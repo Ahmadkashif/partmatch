@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>partmatch: messy parts lists to exact parts</title>
+<style>
+:root{--ink:#111;--soft:#555;--rule:#d8d8d8;--tape:#ffd43b;--tint:#fff6d1;--mono:ui-monospace,"DejaVu Sans Mono",Menlo,Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.5 "Helvetica Neue",Helvetica,Arial,"Liberation Sans",sans-serif}
+header{background:var(--tape);padding:42px 20px 34px}
+.in{max-width:940px;margin:0 auto}
+h1{font-size:clamp(2rem,6.4vw,3.5rem);line-height:1.02;letter-spacing:-.025em;margin:0 0 14px;font-weight:800;max-width:13em}
+header p{margin:0;font-size:1.1rem;max-width:36em}
+main{padding:0 20px 60px}
+h2{font-size:1.5rem;letter-spacing:-.01em;margin:46px 0 6px;font-weight:800}
+p{max-width:40em;margin:0 0 14px}
+.soft{color:var(--soft)}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:6px 24px;padding:14px 0;border-top:1px solid var(--rule)}
+.was{font-family:var(--mono);font-size:.9rem;overflow-wrap:anywhere}
+.was small{display:block;color:var(--soft);font-size:.82rem;margin-top:3px}
+.label{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px}
+.label b{font-family:var(--mono);font-size:1.05rem;overflow-wrap:anywhere}
+.tag{font-size:.85rem;font-weight:700;padding:1px 8px;border:2px solid var(--ink);white-space:nowrap}
+.tag.take{background:var(--ink);color:#fff}
+.tag.look{background:var(--tape)}
+.about{font-size:.88rem;color:var(--soft);margin-top:3px}
+.controls{margin:12px 0 4px}
+input[type=range]{width:100%;max-width:560px;accent-color:#111;height:32px}
+.big{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:10px 0 18px}
+.big div{border-top:6px solid var(--ink);padding-top:8px}
+.big b{display:block;font-size:clamp(1.6rem,6vw,2.6rem);line-height:1.1;letter-spacing:-.02em}
+.wrap{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+th,td{text-align:right;padding:9px 8px;border-top:1px solid var(--rule)}
+th{font-size:.88rem;color:var(--soft);font-weight:400;border:0;vertical-align:bottom}
+th:first-child,td:first-child{text-align:left;padding-left:0}
+tr.us td{font-weight:700;background:var(--tint)}
+footer{border-top:6px solid var(--ink);margin-top:44px;padding-top:14px;font-size:.9rem;color:var(--soft)}
+@media(max-width:620px){.row{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><div class="in">
+<h1>"3.3V reg, SOT-223" is not a part number</h1>
+<p>Parts lists arrive half filled, misspelled or as plain words. partmatch finds the exact part, and says when a person must look.</p>
+</div></header>
+<main><div class="in">
+<h2>One real list, with its part numbers hidden</h2>
+<p class="soft" id="from"></p>
+<div id="rows"></div>
+
+<h2>How sure is sure enough?</h2>
+<p>Move the bar. A low bar saves work, a high bar stops wrong parts from being bought. These counts come from projects the tool had never seen.</p>
+<div class="controls"><label for="cut">Accept a match at <b id="cutsay"></b> or more</label><br><input type="range" id="cut" min="0" step="1"></div>
+<div class="big" aria-live="polite"><div><b id="n1"></b>known parts matched with no human look</div><div><b id="n2"></b>of accepted lines right</div><div><b id="n3"></b>wrong parts let through</div></div>
+
+<h2>Against simpler methods</h2>
+<p id="tested"></p>
+<div class="wrap"><table><thead><tr><th>Method</th><th>Matched with no human look</th><th>Right when accepted</th><th>First guess right</th></tr></thead><tbody id="cmp"></tbody></table></div>
+<p class="soft" style="margin-top:12px">"First guess right" counts every known part, sure or not. Each method set its own bar on the fitting projects, aiming for 98% right.</p>
+<p id="loose"></p>
+<footer id="foot"></footer>
+</div></main>
+<script>
+const D={"project":"EwoudVV/ducktop2","rows":[{"value":"","description":"BAT54WS BAT supply reverse block","footprint":"Diode_SMD:D_SOD-323","mpn":"BAT54WS-7-F","found":[{"name":"BAT54W","about":"Schottky barrier diode, SOT-323","chance":0.7771,"right":true},{"name":"NSR0340HT1G","about":"40V 0.25A Schottky Diode, SOD-323","chance":0.0102,"right":false},{"name":"BZX384xxxx","about":"300mW Zener Diode, SOD-323","chance":0.0068,"right":false}],"none":0.1581,"verdict":"look at it"},{"value":"","description":"CSD18540Q5B high-side charge","footprint":"ducktop2:CSD18540Q5B_DNK","mpn":"CSD18540Q5B","found":[{"name":"CSD18540Q5B","about":"100A Id, 60V Vds, NexFET N-Channel Power MOSFET, 2.2mOhm Ron, 41nC Qg(typ), SON8 5x6mm","chance":0.7878,"right":true},{"name":"ZXCT1009F","about":"High-Side Current Monitor, SOT-23","chance":0.001,"right":false},{"name":"BQ76200PW","about":"High Voltage Battery Pack Front-End Charge/Discharge High-Side NFET Driver, TSSOP-16","chance":0.0007,"right":false}],"none":0.2044,"verdict":"look at it"},{"value":"","description":"SN74LVC1G08DBVR temperature/current readiness","footprint":"Package_TO_SOT_SMD:SOT-23-5","mpn":"SN74LVC1G08DBVR","found":[{"name":"74LVC1G08","about":"Single AND Gate, Low-Voltage CMOS","chance":0.9033,"right":true},{"name":"TMP100","about":"Temperature Sensor with I2C/SMBus Interface, SOT-23-6","chance":0.0026,"right":false},{"name":"LM73","about":"11 to 14 Bit digital temperature sensor with 2 wire interface, SOT23-6","chance":0.0023,"right":false}],"none":0.0887,"verdict":"look at it"},{"value":"","description":"SN74LVC1G17DBVR raw readiness buffer","footprint":"Package_TO_SOT_SMD:SOT-23-5","mpn":"SN74LVC1G17DBVR","found":[{"name":"74LVC1G17","about":"Single Schmitt Buffer Gate, Low-Voltage CMOS","chance":0.9271,"right":true},{"name":"BUF602xDBV","about":"High-Speed, 1000 MHz, Closed-Loop Buffer, SOT23-5","chance":0.0018,"right":false},{"name":"SN74LVC1G125DBV","about":"Single Buffer Gate Tri-State, Low-Voltage CMOS, SOT-23-5","chance":0.0018,"right":false}],"none":0.0669,"verdict":"look at it"},{"value":"","description":"TPS22810DBVR thermal supply shutdown","footprint":"Package_TO_SOT_SMD:SOT-23-6","mpn":"TPS22810DBVR","found":[{"name":"TPS22810DBV","about":"2.7..18V, 2A, 79mohms On-Resistance Load Switch With Thermal Protection, SOT-23-6","chance":0.9896,"right":true},{"name":"TPS7E8101DBV","about":"150mA, 40Vin, 2.8μA low IQ low-dropout regulator, adjustable voltage, SOT-23-5","chance":0.0005,"right":false},{"name":"TPS7E8125DBV","about":"150mA, 40Vin, 2.5Vout, 2.8μA low IQ low-dropout regulator, fixed voltage, SOT-23-5","chance":0.0003,"right":false}],"none":0.0085,"verdict":"take it"},{"value":"","description":"TPS26600PWPR latched startup current limit","footprint":"ducktop2:HTSSOP16_EP_ThermalVias","mpn":"TPS26600PWPR","found":[{"name":"TPS26600PWP","about":"60V, 2A Current Limiting, Industrial eFuse, Reverse Current Blocking, Adjustable Overvoltage cut-off, Active Current Limiting, Circuit Breaker with auto-retry, HTSSOP-16","chance":0.9888,"right":true},{"name":"DRV8800PWP","about":"H-Bridge Motor Driver, TSSOP-16","chance":0.0003,"right":false},{"name":"DRV8801PWP","about":"H-Bridge Motor Driver, TSSOP-16","chance":0.0003,"right":false}],"none":0.0102,"verdict":"take it"},{"value":"","description":"BSS138 CHG thermal CTR pull-down","footprint":"Package_TO_SOT_SMD:SOT-23","mpn":"BSS138LT1G","found":[{"name":"BSS138","about":"50V Vds, 0.22A Id, N-Channel MOSFET, SOT-23","chance":0.9229,"right":true},{"name":"MCP6561-OT","about":"Single 1.8V Low-Power Push-Pull Output Comparator, SOT-23-5","chance":0.0021,"right":false},{"name":"MCP6561R","about":"Single 1.8V Low-Power Push-Pull Output Comparator, SOT-23-5","chance":0.0021,"right":false}],"none":0.0676,"verdict":"look at it"},{"value":"1N5819HW RTC_BAT diode-OR from MCU_3V3","description":"","footprint":"Diode_SMD:Nexperia_CFP3_SOD-123W","mpn":"1N5819HW","found":[{"name":"1N5819","about":"40V 1A Schottky Barrier Rectifier Diode, DO-41","chance":0.7421,"right":true},{"name":"PMEG3010BER","about":"30V, 1A low Vf MEGA Schottky barrier rectifier, SOD-123W","chance":0.0003,"right":false},{"name":"PMEG3010ER","about":"30V, 1A low Vf MEGA Schottky barrier rectifier, SOD-123W","chance":0.0003,"right":false}],"none":0.2551,"verdict":"look at it"},{"value":"2N7002 DFU-mode USB mux force-enable","description":"","footprint":"Package_TO_SOT_SMD:SOT-23","mpn":"2N7002KT1G","found":[{"name":"2N7002","about":"0.115A Id, 60V Vds, N-Channel MOSFET, SOT-23","chance":0.8499,"right":false},{"name":"2N7002H","about":"0.21A Id, 60V Vds, N-Channel MOSFET, SOT-23","chance":0.033,"right":false},{"name":"2N7002E","about":"0.24A Id, 60V Vds, N-Channel MOSFET, SOT-23","chance":0.0327,"right":false}],"none":0.049,"verdict":"look at it"},{"value":"2N7002 maker header isolation enable gate","description":"","footprint":"Package_TO_SOT_SMD:SOT-23","mpn":"2N7002KT1G","found":[{"name":"2N7002","about":"0.115A Id, 60V Vds, N-Channel MOSFET, SOT-23","chance":0.8396,"right":false},{"name":"2N7002H","about":"0.21A Id, 60V Vds, N-Channel MOSFET, SOT-23","chance":0.0326,"right":false},{"name":"2N7002E","about":"0.24A Id, 60V Vds, N-Channel MOSFET, SOT-23","chance":0.0323,"right":false}],"none":0.0478,"verdict":"look at it"},{"value":"2N7002 physical host-VBUS USB connect gate","description":"","footprint":"Package_TO_SOT_SMD:SOT-23","mpn":"2N7002KT1G","found":[{"name":"2N7002","about":"0.115A Id, 60V Vds, N-Channel MOSFET, SOT-23","chance":0.8439,"right":false},{"name":"2N7002H","about":"0.21A Id, 60V Vds, N-Channel MOSFET, SOT-23","chance":0.0328,"right":false},{"name":"2N7002E","about":"0.24A Id, 60V Vds, N-Channel MOSFET, SOT-23","chance":0.0324,"right":false}],"none":0.0498,"verdict":"look at it"},{"value":"2N7002K DFP USB2 enable inverter","description":"","footprint":"Package_TO_SOT_SMD:SOT-23","mpn":"2N7002KT1G","found":[{"name":"2N7002K","about":"0.38A Id, 60V Vds, N-Channel MOSFET, SOT-23","chance":0.9579,"right":true},{"name":"USB2504","about":"USB 2.0 4-Port Hub Hi-Speed Hub Controller","chance":0.0029,"right":false},{"name":"USB2514B_Bi","about":"USB 2.0 Hi-Speed Hub Controller","chance":0.0026,"right":false}],"none":0.034,"verdict":"look at it"},{"value":"2N7002K radio-PG USB enable","description":"","footprint":"Package_TO_SOT_SMD:SOT-23","mpn":"2N7002KT1G","found":[{"name":"2N7002K","about":"0.38A Id, 60V Vds, N-Channel MOSFET, SOT-23","chance":0.9799,"right":true},{"name":"TLV62566DBVx","about":"2.7-V to 5.5-V input, PG Output, 1.5-A high efficiency step-down converter, SOT-23-5","chance":0.0008,"right":false},{"name":"AP2112K-1.8","about":"600mA low dropout linear regulator, with enable pin, 2.5V-6V input voltage range, 1.8V fixed positive output, SOT-23-5","chance":0.0005,"right":false}],"none":0.0157,"verdict":"look at it"},{"value":"2N7002KT1G fan PWM open-drain sink","description":"","footprint":"Package_TO_SOT_SMD:SOT-23","mpn":"2N7002KT1G","found":[{"name":"2N7002K","about":"0.38A Id, 60V Vds, N-Channel MOSFET, SOT-23","chance":0.9936,"right":true},{"name":"BD48ExxG","about":"Standard CMOS Voltage Detector IC, Open Drain Output, SSOP5","chance":0.0002,"right":false},{"name":"MCP6566R","about":"Single 1.8V Low-Power Open-Drain Output Comparator, SOT-23-5","chance":0.0002,"right":false}],"none":0.0054,"verdict":"take it"}],"study":{"projects":{"fit":214,"test":219},"lines":{"fit":6496,"test":6622,"test_in_catalogue":966},"methods":{"partmatch":{"accepted":252,"accepted_right":240,"precision":0.9524,"no_touch":0.2484,"cut_off":0.9875,"first_right":0.734,"in_top_5":0.7961},"exact lookup":{"accepted":244,"accepted_right":220,"precision":0.9016,"no_touch":0.2277,"cut_off":1.0,"first_right":0.2277},"nearest spelling":{"accepted":0,"accepted_right":0,"precision":null,"no_touch":0.0,"cut_off":1.01,"first_right":0.619}},"aims":[{"aim":0.99,"accepted":3,"accepted_right":3,"precision":1.0,"no_touch":0.0031,"cut_off":0.9996},{"aim":0.98,"accepted":252,"accepted_right":240,"precision":0.9524,"no_touch":0.2484,"cut_off":0.9875},{"aim":0.97,"accepted":427,"accepted_right":401,"precision":0.9391,"no_touch":0.4151,"cut_off":0.9315},{"aim":0.95,"accepted":626,"accepted_right":582,"precision":0.9297,"no_touch":0.6025,"cut_off":0.7416}],"by_text":{"full number in the text":{"accepted":174,"accepted_right":173,"precision":0.9943,"no_touch":0.4601,"cut_off":0.9875,"known":376,"first_right":0.9894},"full number missing":{"accepted":78,"accepted_right":67,"precision":0.859,"no_touch":0.1136,"cut_off":0.9875,"known":590,"first_right":0.5712}},"curve":[{"cut_off":0.3,"accepted":714,"right":643},{"cut_off":0.4,"accepted":702,"right":638},{"cut_off":0.5,"accepted":686,"right":628},{"cut_off":0.6,"accepted":662,"right":610},{"cut_off":0.7,"accepted":639,"right":592},{"cut_off":0.8,"accepted":594,"right":551},{"cut_off":0.85,"accepted":543,"right":506},{"cut_off":0.9,"accepted":476,"right":446},{"cut_off":0.93,"accepted":428,"right":402},{"cut_off":0.95,"accepted":399,"right":379},{"cut_off":0.96,"accepted":375,"right":357},{"cut_off":0.97,"accepted":339,"right":323},{"cut_off":0.975,"accepted":319,"right":303},{"cut_off":0.98,"accepted":294,"right":280},{"cut_off":0.985,"accepted":268,"right":255},{"cut_off":0.9875,"accepted":252,"right":240},{"cut_off":0.99,"accepted":230,"right":218},{"cut_off":0.995,"accepted":164,"right":160}],"calibration":[{"from":0,"lines":5895,"said":0.006,"right":0.011},{"from":0.2,"lines":25,"said":0.301,"right":0.36},{"from":0.4,"lines":40,"said":0.511,"right":0.7},{"from":0.6,"lines":68,"said":0.723,"right":0.868},{"from":0.8,"lines":118,"said":0.855,"right":0.89},{"from":0.9,"lines":137,"said":0.941,"right":0.898},{"from":0.97,"lines":339,"said":0.991,"right":0.953}]}},S=D.study,$=i=>document.getElementById(i),pc=(v,d=0)=>v==null?"none accepted":(v*100).toFixed(d)+"%";
+const add=(p,t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;p.append(e);return e};
+$("from").textContent=`Lines from ${D.project} on GitHub. The tool saw the text on the left only. The list's own part number is shown for checking.`;
+const cls={"take it":"take","look at it":"look","not in catalogue":""};
+for(const r of D.rows){const e=add($("rows"),"div","row"),w=add(e,"div","was",r.value||r.description);
+  const more=[r.value?r.description:"",r.footprint].filter(Boolean).join(" · ");if(more)add(w,"small","",more);
+  const right=add(e,"div"),l=add(right,"div","label"),b=r.found[0];add(l,"span","tag "+cls[r.verdict],r.verdict[0].toUpperCase()+r.verdict.slice(1));
+  if(b&&r.verdict!=="not in catalogue"){add(l,"b","",b.name);add(l,"span","",pc(b.chance)+" sure");add(right,"div","about",b.about)}
+  add(right,"div","about",`List says ${r.mpn}: ${b&&b.right?"right":"wrong"}${b&&!b.right&&r.found.slice(1).some(f=>f.right)?", but it is among the next guesses":""}`)}
+const C=S.curve,known=S.lines.test_in_catalogue,near=C.reduce((a,c,i)=>Math.abs(c.cut_off-S.methods.partmatch.cut_off)<Math.abs(C[a].cut_off-S.methods.partmatch.cut_off)?i:a,0);
+$("cut").max=C.length-1;$("cut").value=near;
+const show=()=>{const c=C[+$("cut").value];$("cutsay").textContent=pc(c.cut_off,1);$("n1").textContent=pc(c.right/known);$("n2").textContent=c.accepted?pc(c.right/c.accepted,1):"none";$("n3").textContent=c.accepted-c.right};
+$("cut").oninput=show;show();
+$("tested").textContent=`Fitted on ${S.projects.fit} projects, tested on ${S.projects.test} others: ${S.lines.test.toLocaleString("en")} lines, of which ${known.toLocaleString("en")} name a part in the catalogue.`;
+for(const [k,n] of [["partmatch","partmatch"],["exact lookup","Exact lookup of the value"],["nearest spelling","Nearest spelling"]]){const m=S.methods[k],r=$("cmp").insertRow();if(k==="partmatch")r.className="us";[n,pc(m.no_touch),pc(m.precision,1),pc(m.first_right)].forEach(t=>r.insertCell().textContent=t)}
+const A=S.aims.find(a=>a.aim===.95);
+$("loose").textContent=`With a lower bar, set to aim for 95%, partmatch handled ${pc(A.no_touch)} of known parts and was right on ${pc(A.precision,1)}. Both beat exact lookup, but both fell short of their aim. Some misses are the same chip under a number the answer key could not link.`;
+$("foot").textContent="Catalogue: 20,481 parts from KiCad's symbol library, CC BY-SA 4.0. Test lines: openly licensed hardware projects on GitHub. A small statistical fit, no language model. Always check a part against its datasheet before you order.";
+</script>
+</body>
+</html>

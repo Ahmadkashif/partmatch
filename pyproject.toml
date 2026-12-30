@@ -1,0 +1,19 @@
+[project]
+name = "partmatch"
+version = "0.1.0"
+description = "Matches messy parts list lines to exact electronic parts, and says when a person must look."
+readme = "README.md"
+requires-python = ">=3.12"
+license = "MIT"
+authors = [{ name = "Ahmad Kashif" }]
+dependencies = ["numpy>=2"]
+
+[project.scripts]
+partmatch = "partmatch.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
