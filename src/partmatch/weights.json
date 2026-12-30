@@ -1,0 +1,26 @@
+{
+ "parts": {
+  "whole number": 4.8525,
+  "ordering code left over": 1.5335,
+  "number cut short": 2.0508,
+  "characters missing": -1.2446,
+  "one slip": -2.333,
+  "whole parts sharing the start": -1.2551,
+  "words in common": 2.8651,
+  "same package": 2.4901,
+  "different package": 0.5315,
+  "same voltage": 0.6011,
+  "different voltage": -1.0908,
+  "number in value column": 1.1943,
+  "name length": 2.8133,
+  "best words": 0.3695,
+  "whole, but longer variants exist": -0.6884,
+  "value column names another number": -2.5667
+ },
+ "none": {
+  "always": 7.6551,
+  "text has a part number": -1.0574,
+  "an unknown number is longer": 0.532
+ },
+ "cut_off": 0.9875
+}

@@ -1,0 +1,4386 @@
+[
+{
+"repo": "0xnullsect0r/WifiKiwi",
+"commit": "9b995491bdc792ecdf8915b6509370df62fce60f",
+"licence": "GPL-3.0",
+"paths": [
+"hardware/bom/bom.csv"
+]
+},
+{
+"repo": "147qaz258-ead/AURA-X5",
+"commit": "cf379e9bacd9008e430fe25e425eb965c52ad30e",
+"licence": "MIT",
+"paths": [
+"electronics/bom.csv"
+]
+},
+{
+"repo": "2AMLogic/kicad-tools",
+"commit": "66e77a0af58308b8a32e29b38566f6aae05da926",
+"licence": "MIT",
+"paths": [
+"boards/03-usb-joystick/assembly-bom.csv",
+"boards/03-usb-joystick/output/manufacturing/assembly-bom.csv"
+]
+},
+{
+"repo": "2AMLogic/workbench-io",
+"commit": "c7e489bdf7aa3cce1f67ae609754350f5366ee00",
+"licence": "Apache-2.0",
+"paths": [
+"hardware/main-board/bom.csv"
+]
+},
+{
+"repo": "30350n/spark-inducer",
+"commit": "0047d883a584538ba21e8ecd864211f5ad4cecbd",
+"licence": "CERN-OHL-W-2.0",
+"paths": [
+"manual/bom.csv"
+]
+},
+{
+"repo": "46sayu/MagEncBoard",
+"commit": "c2b43566b2cce150fbc75e16e6c75f08ed79125e",
+"licence": "MIT",
+"paths": [
+"hardware/MagEnc_BOM.csv"
+]
+},
+{
+"repo": "ALeggeUp/confagrid",
+"commit": "052aa09ceba63906ace5ed349a1e4dc369446447",
+"licence": "MIT",
+"paths": [
+"hardware/design/BOM_7574635.csv"
+]
+},
+{
+"repo": "AQUA-Warrior/fpv-drone",
+"commit": "389e8b14b71658a52c427e4a72c7133c4dc27723",
+"licence": "CC-BY-SA-4.0",
+"paths": [
+"BOM/pcbway_bom.csv"
+]
+},
+{
+"repo": "AdhamSamir09/MERIS",
+"commit": "89460257cb3b2f037e946146c0f44a3d63b7ad3d",
+"licence": "MIT",
+"paths": [
+"04_revision_b_hardware_and_pcb_design/bill_of_materials_and_engineering_documentation/BOM-PH-M.csv"
+]
+},
+{
+"repo": "AidanHockey5/STM32_VGM_Player_YM2612_SN76489",
+"commit": "69c863f02d5dcc8da71dd39c5517073bb50211c9",
+"licence": "AGPL-3.0",
+"paths": [
+"Schematics/STM32_MegaBlaster/BOM/DIGIKEY-BOM.csv"
+]
+},
+{
+"repo": "AlpenglowIndustries/Alpenglow_FoxyPride_PCB",
+"commit": "85fc38dc2753417f4898b5af2eebbaf8e689e55e",
+"licence": "MIT",
+"paths": [
+"FoxyPrideBOM Instructions.csv"
+]
+},
+{
+"repo": "Amronos/pcbbench",
+"commit": "f77e86c930b46aa7b59091d4b2516fd142fdfd00",
+"licence": "Apache-2.0",
+"paths": [
+"runs/rp2350-devboard/backplane--gpt-6.3-astra/output/fab/BOM.csv",
+"runs/rp2350-devboard/codex--gpt-6.3-astra/output/fab/Kestrel-BOM.csv"
+]
+},
+{
+"repo": "AndreiVladescu/ESP32-Bit-Pirate-Hardware",
+"commit": "e161c320c8c12e0e757d4d9c21f7b5f592c25e88",
+"licence": "CERN-OHL-W-2.0",
+"paths": [
+"dock/BOM.csv"
+]
+},
+{
+"repo": "AndreiVladescu/Vector-UGV",
+"commit": "f4071d254a13a646e39a5fb6566dbb5e7fc924a9",
+"licence": "CERN-OHL-P-2.0",
+"paths": [
+"hardware/carrier-cm5/production/revA/carrier-cm5-bom.csv",
+"hardware/nose-board/production/revA/nose-board-bom.csv"
+]
+},
+{
+"repo": "Arpanmondalz/Space-Drums-2.0",
+"commit": "a06881e8280df9cf9f62c5e1033efb70c6f476fd",
+"licence": "Apache-2.0",
+"paths": [
+"hardware/Spacedrums_2_BOM.csv"
+]
+},
+{
+"repo": "Arthrimus/Wii-HDMI",
+"commit": "fdffe25ec61987c0f6633158a8bb9f0461094acb",
+"licence": "GPL-3.0",
+"paths": [
+"PCB/Main PCB Set/Wii HDMI Main PCB Set BOM.csv"
+]
+},
+{
+"repo": "Aryann019x/MAZERUNNER",
+"commit": "0db85bf374f9e98fcadc0f6f0d19700759991c4d",
+"licence": "MIT",
+"paths": [
+"BOM_GM20-180SH.csv"
+]
+},
+{
+"repo": "AskAlice/home-automation-pcbs",
+"commit": "102b9fb733a26589fb3c3115d2793caa86114033",
+"licence": "MIT",
+"paths": [
+"boards/irblaster-c3/bom_lcsc.csv"
+]
+},
+{
+"repo": "Azsoft-jp/MCard-StarterKit",
+"commit": "9a222d5b36608b998b6125f48f024d7c7878f1de",
+"licence": "MIT",
+"paths": [
+"hardware/v1/jlcpcb/pcba/lcsc-bom-shortlist.csv"
+]
+},
+{
+"repo": "BTrujillo816/coffee-scale",
+"commit": "1d358a831cc89b27dac001dea948fd47930a756c",
+"licence": "CC-BY-SA-4.0",
+"paths": [
+"hardware/fabrication/coffee-scale BOM.csv"
+]
+},
+{
+"repo": "BadenLab/LED-Zappelin",
+"commit": "dc5a1fca1df29ebe028df02473966ed723d06e5a",
+"licence": "GPL-3.0",
+"paths": [
+"PCB/Stimulator/1-click-bom.csv"
+]
+},
+{
+"repo": "BadenLab/Open-Visual-Stimulator",
+"commit": "3ce845e69c9ec308d1367dced332133a7b016de5",
+"licence": "MIT",
+"paths": [
+"PCB/mosfet_circuit/1-click-bom.csv",
+"PCB/mosfet_circuit_plus_voltage_regulator/1-click-bom.csv"
+]
+},
+{
+"repo": "BasedHardware/omi",
+"commit": "2e8941e26839e21b6f42f588a9db8020eefd94df",
+"licence": "MIT",
+"paths": [
+"omi/hardware/consumer/bom/omi-bom.csv"
+]
+},
+{
+"repo": "BeeHive-org/BeeHive",
+"commit": "a7bbd36c15c2fb293a4699d9088aaf81921192e2",
+"licence": "MIT",
+"paths": [
+"hardware/PCBs/central_hub/1-click-bom.csv",
+"hardware/PCBs/central_hub_v2/1-click-bom.csv"
+]
+},
+{
+"repo": "Believotron/Believotron5000",
+"commit": "1eb144b16ec6377c09a188c316848616bff9a00e",
+"licence": "MIT",
+"paths": [
+"tools/GenerateComponentPlacement/BOM - Copy.csv",
+"tools/GenerateComponentPlacement/BOM.csv"
+]
+},
+{
+"repo": "BenjiTrapp/TrashPandaPaws",
+"commit": "420ea69a5e455326d00265f4e2c41c200f2539b3",
+"licence": "GPL-2.0",
+"paths": [
+"hardware/bom.csv",
+"hardware/fab/raccoon-tap-assembly-bom.csv",
+"hardware/v2-integrated/bom.csv"
+]
+},
+{
+"repo": "BisocMOrg/Keel",
+"commit": "6034c403f70d27c3a1778a8f80ef01165382a4b4",
+"licence": "MIT",
+"paths": [
+"hardware/assembly/Keel_R3_BOM.csv"
+]
+},
+{
+"repo": "BlueFinBima/DCS-FA18C-UFC",
+"commit": "dd94706c966f8da4f51a906421fa1c2e85779c56",
+"licence": "GPL-3.0",
+"paths": [
+"Hardware/DCS Controller V2 BOM.csv"
+]
+},
+{
+"repo": "BlueShark100/Commander",
+"commit": "2434d06d5f1f3c2b15f81c72e1c6b7ff38b770ac",
+"licence": "MIT",
+"paths": [
+"PCB/V1/BOM Commander.csv"
+]
+},
+{
+"repo": "BonBear/open-verisure",
+"commit": "e134d1bbb81cfcdb8cfb31995a75c3e6a48c17d0",
+"licence": "MIT",
+"paths": [
+"868Receiver/pcb/v1/bom.csv"
+]
+},
+{
+"repo": "Brillar0101/NeuralCard",
+"commit": "f4d4b9a20ba05db75e87906b3475376f09cc1103",
+"licence": "CERN-OHL-P-2.0",
+"paths": [
+"fab/BOM_PCBWay.csv"
+]
+},
+{
+"repo": "CARSSCenter/OpenNerve-Standard-Leads",
+"commit": "2377a0952b70726b5b485c95d47d850e3ad3aab9",
+"licence": "CC-BY-4.0",
+"paths": [
+"AMS Lead PCBA/Old/AMS Board BOM.csv"
+]
+},
+{
+"repo": "Charmve/BLE-Security-Attack-Defence",
+"commit": "843e63a27771cca637abda6dc1b1fd3a02c181b7",
+"licence": "BSD-2-Clause",
+"paths": [
+"tools/Ubertooth/hardware/ubertooth-zero/ubertooth-zero-bom.csv"
+]
+},
+{
+"repo": "Circuit-Stitch/TLV320ADC-breakout",
+"commit": "046d8cc6463f49fdec38d924db131df241ebe76f",
+"licence": "CERN-OHL-W-2.0",
+"paths": [
+"pcbway/adc-breakout-bom.csv"
+]
+},
+{
+"repo": "CoretechR/Retro-Audio",
+"commit": "01008b67592fb21270d6392811d1c97daabb67c5",
+"licence": "GPL-3.0",
+"paths": [
+"EAGLE Files/Retro Audio Rev2.1 BOM.csv"
+]
+},
+{
+"repo": "Cptmeme/Nanoleaf-Shapes-controller",
+"commit": "8c34cdddfa3c940fcaa87863a3af7d2ba0290179",
+"licence": "GPL-3.0",
+"paths": [
+"hardware/fab/pcbway/bom_pcbway.csv"
+]
+},
+{
+"repo": "Crekk/WirelessGateController",
+"commit": "bb983de1adbc9901db9cee06f334783c05543594",
+"licence": "MIT",
+"paths": [
+"manufacturing/v1.0/files/PCBWay_bom.csv"
+]
+},
+{
+"repo": "CyberXZT/atx-q630",
+"commit": "15b31ac553bdb3c7bd50062a154e72d05102645b",
+"licence": "CC-BY-SA-4.0",
+"paths": [
+"bom.csv"
+]
+},
+{
+"repo": "Cypherico/Hojicha44",
+"commit": "53ffb03fbf8714066d85215cbdea6e8b3e0d67d3",
+"licence": "CERN-OHL-S-2.0",
+"paths": [
+"hardware/pcb/releases/v0.6.4/Right/bom-manual.csv",
+"hardware/pcb/releases/v0.6.4/Right/bom-purchasing.csv",
+"hardware/pcb/releases/v0.6.8/Left/bom-electronics-manual.csv"
+]
+},
+{
+"repo": "DCHHV/DC26_HHV_RE",
+"commit": "3d7b8e128b066d6fee646e2d19a4840bc44f8c35",
+"licence": "MIT",
+"paths": [
+"Hardware/HHV_DC26_challenge_BOM.csv"
+]
+},
+{
+"repo": "DaGooseYT/SMT-PBTS",
+"commit": "0a3a546fd436155685412d89ff951cc357b66fa0",
+"licence": "GPL-3.0",
+"paths": [
+"SMT-PBTS_v4.0_BoM.csv"
+]
+},
+{
+"repo": "DaGooseYT/dagoosebox",
+"commit": "cc7522e2afc88224c9056b39a70326ed2deac374",
+"licence": "GPL-3.0",
+"paths": [
+"BoM/DaGoose Box - BoM.csv"
+]
+},
+{
+"repo": "Dainis-2018/MashTouch",
+"commit": "d93b3e6927bda06d367492edcc2824ffad824a99",
+"licence": "GPL-3.0",
+"paths": [
+"hardware/backpack/bom.csv"
+]
+},
+{
+"repo": "DevonHope/NudgeBand",
+"commit": "0ac6ad89a3251f251b8dc6d2f1a9fc58e56c8483",
+"licence": "MIT",
+"paths": [
+"hardware/dock/rev-a/pcb/fab/bom_jlcpcb.csv",
+"hardware/dock/rev-b/pcb/fab/bom_jlcpcb.csv",
+"hardware/dock/rev-d/pcb/fab/bom_jlcpcb.csv"
+]
+},
+{
+"repo": "Dheerajsom/MINTS_DREAM_V2",
+"commit": "f3e5fcb6decc15318610fce224d288ab5ab2c402",
+"licence": "MIT",
+"paths": [
+"nextpcb/production_files/BOM-dreamV1_0.csv"
+]
+},
+{
+"repo": "DiamondFire11/Tartarus-Joystick-Mod",
+"commit": "a705d09d1f0aaac5674dc7fa82e433f2f069a664",
+"licence": "GPL-3.0",
+"paths": [
+"docs/BOM.csv"
+]
+},
+{
+"repo": "DrinkingSubset/PS-Portal-Custom-PCB",
+"commit": "0e906e02f811f0c0b4707eb0360544b0084e9eab",
+"licence": "CERN-OHL-S-2.0",
+"paths": [
+"bom.csv"
+]
+},
+{
+"repo": "EEVengers/ThunderScope",
+"commit": "cbcece0018b1c86109eba6a193d4ebe7c6f52e0a",
+"licence": "MIT",
+"paths": [
+"Hardware/Thunderscope_Rev5.3/Outputs/TS-PCIe Assembly/Thunderscope_Rev5.3_TS-PCIe_PVT_BOM.csv",
+"Hardware/Thunderscope_Rev5.3/Outputs/TS-USB4 Assembly/Thunderscope_Rev5.3_TS-USB4_MP_BOM.csv",
+"Hardware/Thunderscope_Rev5.3/Outputs/TS-USB4 Assembly/Thunderscope_Rev5.3_TS-USB4_PVT_BOM.csv"
+]
+},
+{
+"repo": "EPFLXplore/XRE_LeggedRobot_HW",
+"commit": "a87c24e411bf721617aa5b2bffe89d223b955c65",
+"licence": "Apache-2.0",
+"paths": [
+"amulet_controller/Manufacturing/Assembly/amulet_controller-BOM.csv",
+"amulet_controller/Manufacturing/Assembly/amulet_controller-PCBWay-BOM.csv"
+]
+},
+{
+"repo": "Eminkaya0/passive-868mhz-backscatter-tag",
+"commit": "60d898e845559507118b88e0c086286113f9bcfc",
+"licence": "MIT",
+"paths": [
+"hardware/v3_pic10lf322/manufacturing/BOM_v3_JLCPCB.csv",
+"hardware/v4_flex_ultra_thin/manufacturing/BOM_v4_Flex_JLCPCB.csv"
+]
+},
+{
+"repo": "EnAccess/Cicada-GSM-HW",
+"commit": "0f1ba68ba68e41f9a1977870098035bdc323c194",
+"licence": "MIT",
+"paths": [
+"manufacturing/cicad-2g/bom/P-1000010-V3.3.0_Okra Cicada 2G PCBA_BOM.csv"
+]
+},
+{
+"repo": "EwoudVV/ducktop2",
+"commit": "fe064df8ce8e7a908d68a94ddd9343584e4a73c7",
+"licence": "MIT",
+"paths": [
+"manufacturing/bms/pcbway/BOM.csv",
+"manufacturing/nextpcb_quote/mainboard_bom.csv",
+"manufacturing/nextpcb_quote/retired_pre_8862f57/mainboard_bom.csv"
+]
+},
+{
+"repo": "Fberbari/AAQuad-Evolution",
+"commit": "f814018da1e38333389a09ace3ae72fe93b4eaa8",
+"licence": "MIT",
+"paths": [
+"PCB/KicadFiles/BOM.csv"
+]
+},
+{
+"repo": "FindMyCat/engineering-docs",
+"commit": "4fc4da8439221368f5b8239dfb04a298777576b3",
+"licence": "MIT",
+"paths": [
+"public/PCBFiles/FindMyCat-BOM.csv"
+]
+},
+{
+"repo": "Fluepke/Fluepdot",
+"commit": "8a3438d0811d71c04c77b52fab958df2153004ba",
+"licence": "AGPL-3.0",
+"paths": [
+"hardware/fluepboard/production_files/bom.csv"
+]
+},
+{
+"repo": "FreepoetOfficial/FREEPOET-GRID",
+"commit": "c9b50787c785c89c6a603dd7bee9179e45471598",
+"licence": "GPL-3.0",
+"paths": [
+"hardware/pcb/assembly/Grid_BOM_2026-11-29.csv"
+]
+},
+{
+"repo": "Gamecard/k2-plus-nozzle-changer",
+"commit": "fb51defdf794093c94cca70d6a7c8fbc134079bc",
+"licence": "CERN-OHL-W-2.0",
+"paths": [
+"cm5-carrier-pcb/ausgabe/jlcpcb_bom.csv",
+"cm5-carrier-pcb/ausgabe/nutzen/jlcpcb_bom.csv"
+]
+},
+{
+"repo": "GarethCooke/Arduino",
+"commit": "d1aa9fa6df44a6961183bf455676a09578824e79",
+"licence": "GPL-3.0",
+"paths": [
+"Projects/LEDStrip/PCB/KiCad/pcbway_production/2025-03-15-16-16-04/LEDStrip.kicad_pcb_bom.csv"
+]
+},
+{
+"repo": "Global-Health-Labs/nPOC-BB",
+"commit": "8112b26f877ef13773535167dc8ca942b8a537cc",
+"licence": "CC0-1.0",
+"paths": [
+"docs/tables/nPOC-BB_gamma_main_PCBA_BOM.csv"
+]
+},
+{
+"repo": "GoWired/GoWired-Project",
+"commit": "edec775b01911cc85035f14e3fcfc455097dc60a",
+"licence": "GPL-3.0",
+"paths": [
+"Hardware/GoWired Adapter/Assembly/BOM GoWired Adapter v1.csv"
+]
+},
+{
+"repo": "Gokul3611/smarthome-controller",
+"commit": "7813633f96d9a6066674f69dbb091e1b7a15d0b3",
+"licence": "MIT",
+"paths": [
+"hardware/pcb/BOM.csv"
+]
+},
+{
+"repo": "Guiimartinho/open-power-profiler",
+"commit": "75a9aeebf61dbe957233ba025204bfcfa9e884c6",
+"licence": "MIT",
+"paths": [
+"hardware/doc/bom.csv"
+]
+},
+{
+"repo": "Gultak/parkside-charger",
+"commit": "05290440d64c321b861a21efeef341c9406f7d44",
+"licence": "Apache-2.0",
+"paths": [
+"electronics/controller-board/fab/controller_board_bom.csv",
+"electronics/controller-board/fab/controller_board_bom_all.csv"
+]
+},
+{
+"repo": "Gutenshit/CANBadger",
+"commit": "101c0bdb13d07dbd5326c8c0dbd1b5843e330781",
+"licence": "GPL-3.0",
+"paths": [
+"BOM.csv"
+]
+},
+{
+"repo": "HackGT/hardware",
+"commit": "e3864a8fb199e5cc8d39ad02e42ba8b15a479873",
+"licence": "MIT",
+"paths": [
+"PCBs/checkin-tiny/wifi BOM.csv",
+"PCBs/clock/clock BOM.csv",
+"PCBs/hackgt6-badge/tophat BOM.csv"
+]
+},
+{
+"repo": "HackerHotel/PCB",
+"commit": "b11a20ef1db3e4f18a76837f236bb73cc2cefa56",
+"licence": "MIT",
+"paths": [
+"assembly/hh2019_proto_BOM.csv"
+]
+},
+{
+"repo": "Hastte/BLE-Sensor",
+"commit": "ea220dd056783b7a6013da1cd5695d90c05cfd48",
+"licence": "MIT",
+"paths": [
+"hardware/BOM.csv"
+]
+},
+{
+"repo": "HologramEducation/beaglephone-pocket",
+"commit": "87a19ee03956216790104d8ae97035fc9b18a29e",
+"licence": "CC-BY-4.0",
+"paths": [
+"KiCAD/beaglephone-pocket-BOM.csv"
+]
+},
+{
+"repo": "HughF/a1200-hdmi",
+"commit": "b07e2d284d6bdc55734e3f611f7b27d6c656dc83",
+"licence": "GPL-3.0",
+"paths": [
+"hw/hdmi/bom/hdmi_bom.csv"
+]
+},
+{
+"repo": "InachisLabs/uart-finder",
+"commit": "1667ef2cc9eaafad7525410d94923b070321a5df",
+"licence": "BSD-2-Clause",
+"paths": [
+"hardware/BOM.digikey.csv"
+]
+},
+{
+"repo": "InvncibiltyCloak/ESPMaslowController",
+"commit": "4aa650b91993f88fd748e334541e17836af6ae5c",
+"licence": "CC-BY-SA-4.0",
+"paths": [
+"ESPMaslowController-BOM.csv"
+]
+},
+{
+"repo": "Jana-Marie/CH330_Hardware",
+"commit": "e638b81daef68ff12d93f52ec12bd331fdb17832",
+"licence": "GPL-3.0",
+"paths": [
+"bom.csv"
+]
+},
+{
+"repo": "Jana-Marie/OtterScreenAdapter",
+"commit": "efadd7f7d8cf9624ea5f18d1de172201ba90ad74",
+"licence": "GPL-3.0",
+"paths": [
+"BOM.csv"
+]
+},
+{
+"repo": "Jana-Marie/hoverboard-breakout",
+"commit": "413e4c963f38c12b7948b0283cdcdc56078716aa",
+"licence": "GPL-3.0",
+"paths": [
+"nunchuk_breakout/BOM.csv"
+]
+},
+{
+"repo": "JeremyLakeyJr/mesh-phone",
+"commit": "37eb56205233fd93c2bb7e090973828f06379453",
+"licence": "MIT",
+"paths": [
+"archive/handset-before-charge-inhibit/f6a718089db5/power-supervisor-bom.csv",
+"hardware/handset-rev-a/generated/charge-inhibit-bom.csv",
+"manufacturing/bom_priced.csv"
+]
+},
+{
+"repo": "JitDey2004/smartwatch",
+"commit": "42f24cc868c457ed57a729d028b80accac76486e",
+"licence": "GPL-3.0",
+"paths": [
+"gerbers/osw-bom_v.csv"
+]
+},
+{
+"repo": "Johboh/xlp-active-heater",
+"commit": "1a456378fbbf0c2b12ab922f6948446c73bde4c5",
+"licence": "GPL-3.0",
+"paths": [
+"hardware/v1/bom/xlp-active-heater_v1_bom.csv"
+]
+},
+{
+"repo": "JuggernautPanda/beagleboneblack",
+"commit": "1580d143a2881e61b6a43fa1c9b3bd66450a3043",
+"licence": "CC-BY-4.0",
+"paths": [
+"BeagleBone_Black_Wireless_BOM.csv"
+]
+},
+{
+"repo": "KIHestad/Ctrl-MC",
+"commit": "976bebc5b729e3b6fea11c4af2a596fb9e76ff95",
+"licence": "MIT",
+"paths": [
+"ioUnit Prototype 2026-12/KiCad Project/CtrlMC_ioUnit_Prototype_2026-12/Fabrication/_bom.csv"
+]
+},
+{
+"repo": "KaliAssistant/Fox-Jack",
+"commit": "942b3b976fe9b390442ece532819ac4a67cf25cc",
+"licence": "GPL-3.0",
+"paths": [
+"pcb/gerber/BOM.csv"
+]
+},
+{
+"repo": "KofTwentyTwo/Unda22-Hardware",
+"commit": "14fda8aec629e938b3dc791c32a81c4403fe9de0",
+"licence": "MIT",
+"paths": [
+"manufacturing/power-path/protection/BOM.csv"
+]
+},
+{
+"repo": "KrasForge/Radian",
+"commit": "cc6e0843dda4d9b32250b3c6ac75dfa42a89e122",
+"licence": "MIT",
+"paths": [
+"hardware/courant/deliverables/courant-bom.csv"
+]
+},
+{
+"repo": "KuriRobot/Kuri-Documentation",
+"commit": "4fcb89abd26ec9f3ecb26582512e463f04b3d3c1",
+"licence": "MIT",
+"paths": [
+"assets/hardware/PCBA BOMs/CE-00020_BumpSwitches_BOM_E01.csv",
+"assets/hardware/PCBA BOMs/CE-00026_VolumePowerButtonBoard_BOM_G01.csv",
+"assets/hardware/PCBA BOMs/CE-00029_MicrophoneBoard_BOM_D01.csv"
+]
+},
+{
+"repo": "Lab217MX/Kraken-Kit",
+"commit": "38f81bbf1635eae3265a3812ff715007079bd05c",
+"licence": "MIT",
+"paths": [
+"Bitpirate_Main/BusPirate_Main_KiCAD/pcbway_production/2026-07-07-22-29-36/BitPirate_Main_PCB.kicad_pcb_bom.csv"
+]
+},
+{
+"repo": "LeClubSandwichStudio/LaCOOLBoardHardware",
+"commit": "1689c4781afa4bc60d7246116b757b9752585ec6",
+"licence": "CC-BY-SA-4.0",
+"paths": [
+"BOM_PCB_lacoolBoard_V1.1.3.csv"
+]
+},
+{
+"repo": "LouDnl/USBSID-Pico",
+"commit": "0aedddf4a0de6fc5060772c1e3a062b93b1f4e60",
+"licence": "GPL-2.0",
+"paths": [
+"hardware/USBSID-Pico-v1.3/gerbers/bom.csv"
+]
+},
+{
+"repo": "MS3R5P/OPEN-ICSP",
+"commit": "0d9a1f8f869ea8e2d064e1b39f84cdb7e14fc45a",
+"licence": "GPL-3.0",
+"paths": [
+"hardware/BOM.csv"
+]
+},
+{
+"repo": "MadlyFX/OpenLUX-LED-Video-Light",
+"commit": "13dd1694182cff205ec6d595e763645ff11ac59f",
+"licence": "MIT",
+"paths": [
+"Bom_8130194.csv"
+]
+},
+{
+"repo": "MathKnitting/silverreed-firmware",
+"commit": "46f3e969ba5edb03de4565a7696760bbc89bb7b7",
+"licence": "GPL-3.0",
+"paths": [
+"hardware/bom_sourcing.csv"
+]
+},
+{
+"repo": "Mehdi-Ldj/usb3-dock",
+"commit": "a3f3eec535dab72f9930fd250f3a12331d6f7861",
+"licence": "CERN-OHL-P-2.0",
+"paths": [
+"hardware/rev-a/usb3-dock-jlcpcb-bom.csv"
+]
+},
+{
+"repo": "MelansonTech/Melanson-Tech-Isolated-Shunt-Amplifier",
+"commit": "2b5b79505cee5915f82ef7ff35d64624686aec17",
+"licence": "CERN-OHL-S-2.0",
+"paths": [
+"hardware/review/bom_rev3.csv"
+]
+},
+{
+"repo": "Michael-Lloyd/NotTP_AVR",
+"commit": "0d985d5f9ef47ee0563ccc87e1352d9c62b17079",
+"licence": "GPL-3.0",
+"paths": [
+"BOM_digikey.csv"
+]
+},
+{
+"repo": "MorseKOB/MuKOB",
+"commit": "6f1fe637b2c7290ef8dab33b854a9f7c482c7aa3",
+"licence": "MIT",
+"paths": [
+"hw/parts_lists/MK-KS.csv"
+]
+},
+{
+"repo": "N-Pulse/EMG-HW-MainBoard",
+"commit": "ce2d59f0f05e3cb571b2be5a3e28edecb60c0113",
+"licence": "CC-BY-4.0",
+"paths": [
+"Processing_board/$BOM.csv"
+]
+},
+{
+"repo": "NOAA-PMEL/EcoFOCI_PopUp",
+"commit": "481e468106a3b6b43f64fabe7e53738e71a027bc",
+"licence": "MIT",
+"paths": [
+"Engineering/BillOfMaterials/DigiKey BOM  Rev 5.3.2.csv"
+]
+},
+{
+"repo": "Naquino14/ND68",
+"commit": "f7d9dadd13470678f9772fcc79ef94c7640b7f5a",
+"licence": "GPL-3.0",
+"paths": [
+"Final BOM.csv"
+]
+},
+{
+"repo": "NationalAssociationOfRealtors/IndoorAirQualitySensor",
+"commit": "ed460f9b4a231e33a154398309e8eb3142f79d31",
+"licence": "Apache-2.0",
+"paths": [
+"hardware/Previous versions/v0.51/sensor_board_BOM.csv"
+]
+},
+{
+"repo": "NationalAssociationOfRealtors/PiAQ",
+"commit": "f737ce59ebba12fb80182efc82a73e8e2ed7053c",
+"licence": "Apache-2.0",
+"paths": [
+"hardware/v0.1/PiHAT_BOM.csv",
+"hardware/v0.2/PiHAT_BOM.csv"
+]
+},
+{
+"repo": "NebraLtd/LoRa-mPCIe",
+"commit": "828c918112d561d8bf243dd4f219fff1a9f8e5f1",
+"licence": "Apache-2.0",
+"paths": [
+"hardware/Outputs/Assembly/LoRa_PCIe_GW-SPI_868M_NON-GNSS_NON_TEMP/LoRa_PCIe_GW-SPI_868M_NON-GNSS_NON_TEMP_BOM.csv"
+]
+},
+{
+"repo": "NebraLtd/nebra-lora-hardware",
+"commit": "7f56b8292b972570a67be161518306fcdbe2fb0e",
+"licence": "CC-BY-SA-4.0",
+"paths": [
+"Helium-Hotspot-HAT-V1/HARDWARE/GERBERS/CAMOutputs/Assembly/BOM_RAK833BACKPLANE.csv"
+]
+},
+{
+"repo": "NevynIt/miniMIDI-v2",
+"commit": "a88575ccc8bf703d697ac8d6fb3fd49226d900fa",
+"licence": "MIT",
+"paths": [
+"hardware/compute/BOM_candidates.csv"
+]
+},
+{
+"repo": "NickStassen/nicklink",
+"commit": "ccd08a60fb59ee41c53eace29f35870df3e9a5b4",
+"licence": "MIT",
+"paths": [
+"fabrication/v1.1/nicklink_BOM.csv"
+]
+},
+{
+"repo": "NorthernWidget-Skunkworks/Project-Calypso",
+"commit": "782f5a4c1ce93a1cc8b29d8104e904e8499098a3",
+"licence": "CC-BY-SA-4.0",
+"paths": [
+"SrD-2018/Hardware/Calypso-BoM_SrD-2018.csv"
+]
+},
+{
+"repo": "NorthernWidget/Project-Haar",
+"commit": "dd93a1eb60395d5a828cc5d1aa93cd9ae974a78c",
+"licence": "CC-BY-SA-4.0",
+"paths": [
+"Hardware/Haar_HardMount_BOM.csv"
+]
+},
+{
+"repo": "NorthernWidget/Project-Margay",
+"commit": "25f97c8ae96f679a07e68675ceff2103ae360f24",
+"licence": "CC-BY-SA-4.0",
+"paths": [
+"Production/Margay_BoM_3v0_-_2026-11-04.csv"
+]
+},
+{
+"repo": "NorthernWidget/Project-Walrus",
+"commit": "82ecab241a5c967e9cfd284d16d0c25a06032556",
+"licence": "CC-BY-SA-4.0",
+"paths": [
+"Hardware_LargePTH/TPDH-Walrus_BOM.csv"
+]
+},
+{
+"repo": "NorthernWidget/TLog",
+"commit": "97192397d49d3478f13ca2d3eb9fdcab8e5b4d8f",
+"licence": "CC-BY-SA-4.0",
+"paths": [
+"ALog-TLog/TLog_BOM.csv"
+]
+},
+{
+"repo": "ONLYA/BadUSB-Kill-Switch",
+"commit": "2fb1bf1ec039be35f1e16f41543f6fc08b844619",
+"licence": "GPL-3.0",
+"paths": [
+"Hardware/Electronics/BadUSB Killer v1/hid_detector_BOM.csv"
+]
+},
+{
+"repo": "OS-MPI/MPS",
+"commit": "9f3107c9e8f9096a1b8bb31f9ed3d59f32545b15",
+"licence": "GPL-3.0",
+"paths": [
+"Electrical Hardware/EAGLE Circuits/Drive_Amplifier/CAMOutputs/Assembly/MPS_Drive_Amp_2.csv"
+]
+},
+{
+"repo": "Open-Smartwatch/open-smartwatch-gps",
+"commit": "744b1f4074e90fff00ded519dc4430f6050fd8d2",
+"licence": "GPL-3.0",
+"paths": [
+"gerbers/osw-bom_v.csv"
+]
+},
+{
+"repo": "Open-Smartwatch/open-smartwatch-light",
+"commit": "55ce0ec0e0254e03b575917788cb001507b01619",
+"licence": "GPL-3.0",
+"paths": [
+"gerbers/osw-light-bom.csv"
+]
+},
+{
+"repo": "OpenAgricultureFoundation/openag-electrical",
+"commit": "4a127b2f2a6815ac483dd77b14dd92ce027c93e8",
+"licence": "GPL-3.0",
+"paths": [
+"prj/pfc-edu/v4.0/PCBA_bom.csv"
+]
+},
+{
+"repo": "OpenMaxFire/OpenMaxFire",
+"commit": "debe9750db85370704857176994d84e858d95b44",
+"licence": "MIT",
+"paths": [
+"hardware/openmaxfire-service-adapter/bom/preliminary-bom.csv"
+]
+},
+{
+"repo": "Pclika/mcp-platform",
+"commit": "f4df9cfaf37af60e32a41cb52c72c11118ee616f",
+"licence": "Apache-2.0",
+"paths": [
+"hardware/kicad/jlcpcb_bom.csv"
+]
+},
+{
+"repo": "PeaPodTechnologies/PeaPod",
+"commit": "38ed7e71bb12dd68170f3337d1f5548e455bd2c1",
+"licence": "MIT",
+"paths": [
+"builds/microgreens/hardware/boms/microgreens_bom_components.csv",
+"subsystems/automation/hardware/boms/automation_bom_components.csv",
+"subsystems/lighting/hardware/led/boms/lighting_led_component_bom.csv"
+]
+},
+{
+"repo": "PionixPublic/cb-sat-ac",
+"commit": "df10b3dd4af8f881ab8740a3c8564e2872cdd7cc",
+"licence": "CERN-OHL-P-2.0",
+"paths": [
+"cb-sat-ac/bom-cb-sat-ac.csv",
+"cb-sat-ac/production/1.2/bom-cb-sat-ac.csv"
+]
+},
+{
+"repo": "Protonverse-Labs/proton-ai-core-vision-plus",
+"commit": "00ad982c06f482fd4921bb5e2f22b84c03527cf6",
+"licence": "CERN-OHL-P-2.0",
+"paths": [
+"hardware/BOM.csv"
+]
+},
+{
+"repo": "PubInv/krake",
+"commit": "895f5c914f68d619ada8aa55b880f1789af6edae",
+"licence": "AGPL-3.0",
+"paths": [
+"PCBa_KRAKE/PCBa_KRAKEKiCad6_250128_1359_BOM.csv"
+]
+},
+{
+"repo": "QuickLogic-Corp/qomu-dev-board",
+"commit": "662f8841bdc1ed35c1539ac381182159d7cd5914",
+"licence": "CC-BY-SA-4.0",
+"paths": [
+"fab/pvt1b/qomu-board-bom-debug-pvt1b.csv",
+"fab/pvt1b/qomu-board-bom-prod-pvt1b.csv"
+]
+},
+{
+"repo": "QuickLogic-Corp/quick-feather-dev-board",
+"commit": "0cffe8c717fb19145d32ca2933ee7f45fababc81",
+"licence": "CC-BY-SA-4.0",
+"paths": [
+"doc/quickfeather-board-BOM-by-layer.csv",
+"doc/quickfeather-board-BOM-populated.csv"
+]
+},
+{
+"repo": "RCMgames/RCM-Hardware-Nibble",
+"commit": "ec40f684cd73bc72bfa4e5f434be5392d04eaae3",
+"licence": "MIT",
+"paths": [
+"PCB production/BOM-RCMhardwareNibble-v1.8.csv"
+]
+},
+{
+"repo": "RTGS-Lab/Project-Gonk",
+"commit": "346995b02a46a62f1a0c899b184bdf74a5554e31",
+"licence": "CC-BY-SA-4.0",
+"paths": [
+"18650_1S3P/Production/Legacy/18650_1S3P_BoM.csv",
+"18650_1S3P/Production/Legacy/18650_1S3P_BoM_ALTPARTS.csv"
+]
+},
+{
+"repo": "RTGS-Lab/Project-Kestrel",
+"commit": "4531bba269e10d33e8866283889c40a0a308d147",
+"licence": "CC-BY-SA-4.0",
+"paths": [
+"Production/MainLogger_1v5_BoM_2022-05-04.csv",
+"Production/MainLogger_1v9_BoM_2023-06-15.csv"
+]
+},
+{
+"repo": "RTGS-Lab/Talon-Auxiliary",
+"commit": "481893540aee3e009ac7c98008c8bd350ff54f48",
+"licence": "CC-BY-SA-4.0",
+"paths": [
+"Production/AuxTalon_LoadSwitch_1v4_BoM_2022-05-03.csv",
+"Production/AuxTalon_LoadSwitch_1v5_BoM_2023-07-07.csv"
+]
+},
+{
+"repo": "RTGS-Lab/Talon-SDI12",
+"commit": "10fa75d569e4cc0d9df58e523539647c02b93214",
+"licence": "CC-BY-SA-4.0",
+"paths": [
+"Production/Talon_SDI12_1v4_BoM_2022-05-04.csv"
+]
+},
+{
+"repo": "Reemuson/MENG4210-Project",
+"commit": "b7efb590403b48e7a5be01ea91398e0336197d5d",
+"licence": "MIT",
+"paths": [
+"Manufacturing/Assembly/DREAM-bom.csv"
+]
+},
+{
+"repo": "RemiFM/USB-LiDAR-VL53L9",
+"commit": "185773d6474fbdc858933a1b90cd117fbac393bc",
+"licence": "MIT",
+"paths": [
+"pcb/production/v0.1/USB-LiDAR-VL53L9_BOM.csv"
+]
+},
+{
+"repo": "RenatTOP/hw-review-agent",
+"commit": "b1210f13170eb856dce2c098060a5b77cd98a603",
+"licence": "MIT",
+"paths": [
+"upload/power-board-revA-bom.csv"
+]
+},
+{
+"repo": "RoboJackets/robocup-pcb",
+"commit": "dfdf81a12ed3a483fe5ddf723f1c6dfbae9436b3",
+"licence": "Apache-2.0",
+"paths": [
+"boards/develop-2027/controlboard/prototype/ControlBoard2027/ControlBoard2027_BOM_full.csv",
+"boards/develop-2027/controlboard/prototype/RadioBoard2027/RadioBoard2027_BOM_full.csv",
+"boards/develop-2027/controlboard/prototype/RadioBoard2027/RadioBoard2027_BOM_mouser.csv"
+]
+},
+{
+"repo": "Sailiono/halokia-stm32-4l-hw",
+"commit": "95a5732ffe872704917ccbf404760123a37e09f6",
+"licence": "MIT",
+"paths": [
+"hardware/bom.csv"
+]
+},
+{
+"repo": "Samuel-Habib/VaporTrack",
+"commit": "6505777c7539805f175782bd37e8ad38d4227c44",
+"licence": "MIT",
+"paths": [
+"hardware/VaporTrack_BOM.csv"
+]
+},
+{
+"repo": "Scarlett-stack/TSC-FUSION-PROJECT",
+"commit": "a22484c35e629b01249d2f5af330bf9174395913",
+"licence": "Apache-2.0",
+"paths": [
+"Manufacturing/PROIECT v25-bom.csv"
+]
+},
+{
+"repo": "Severson-Group/AMDS",
+"commit": "3d00371b9d256e778e6d649e111a559900f64150",
+"licence": "BSD-3-Clause",
+"paths": [
+"HighVoltageCard/REV20200913C/high-voltage-sensor-bom.csv",
+"LowVoltageCard/REV20200902B/low-voltage-card-bom.csv",
+"Mainboard/REV20200920D/mainboard-bom.csv"
+]
+},
+{
+"repo": "Sharankarthick/PCB-for-Drone-Development",
+"commit": "d1dc7b102654c22ec9da413eb86a4aae1edd30a4",
+"licence": "MIT",
+"paths": [
+"Altium_Design_Files/BOM.csv"
+]
+},
+{
+"repo": "Shrike-Lab/HomeLab-PDU-V1",
+"commit": "78e86834133fecfb3b7b1e772873e46727ede10c",
+"licence": "CERN-OHL-S-2.0",
+"paths": [
+"PCB/PCBWay/HomeLab-PSU-V1_BOM.csv"
+]
+},
+{
+"repo": "Smoothieware/smoothieware-website-v1",
+"commit": "db6fe4a1b1e0cae186c36fe29fa25da4f7ed49dc",
+"licence": "GPL-3.0",
+"paths": [
+"docs/images/extensions/differential-signal-extender/v16/differential-signal-extender-tx-bom.csv",
+"docs/images/extensions/hall-endstop-breakout/v20/hall-endstop-breakout-bom.csv",
+"docs/images/extensions/inductive-proximity-sensor-adapter/v23/inductive-proximity-sensor-adapter-bom-header-2.54mm.csv"
+]
+},
+{
+"repo": "SnakeDoc/ShotTimer",
+"commit": "050997622027db38ef1eb0649665240fc4999d8d",
+"licence": "MIT",
+"paths": [
+"hardware/designs/KiCad/ShotTimer/bom/ShotTimer_bom_1.0_(udefault).csv",
+"hardware/designs/KiCad/ShotTimer/bom/ShotTimer_bom_1.2_(udefault).csv",
+"hardware/designs/KiCad/ShotTimer/bom/ShotTimer_bom_1.3_(udefault).csv"
+]
+},
+{
+"repo": "SonalPinto/purple-owl",
+"commit": "dc14b409067902b1a8af1243317afc862ac894b7",
+"licence": "MIT",
+"paths": [
+"pcb/v1.0/seeed/assembly/BOM-purple-owl-v1p0.csv"
+]
+},
+{
+"repo": "SqueakyFloors/ubertooth",
+"commit": "9bf6ccd0d4be38ed5b1f4639b7c7117767a55e27",
+"licence": "GPL-2.0",
+"paths": [
+"hardware/ubertooth-zero/ubertooth-zero-bom.csv"
+]
+},
+{
+"repo": "SrSupp/Helene_electronics",
+"commit": "87f57c82e8faef417bf6e6ff20f4e58200abc669",
+"licence": "MIT",
+"paths": [
+"pcb/opt_ext_H_Bridge/Production/Digikey_Bom.csv"
+]
+},
+{
+"repo": "StuartF303/vandaemon",
+"commit": "744d32a61fbc33b9ba8b34dca7a6799ffe5b8fdd",
+"licence": "Apache-2.0",
+"paths": [
+"hw/VDDimmer/VANDIMMER-4CH2A-bom.csv",
+"hw/VDDimmer/bom-mapping.csv"
+]
+},
+{
+"repo": "StuckAtPrototype/Racer",
+"commit": "846dd3e61d09326e859afb4a6e73fecdc2f2f016",
+"licence": "Apache-2.0",
+"paths": [
+"hardware/racer/racer-v1.0-BOM.csv"
+]
+},
+{
+"repo": "Sussex-Neuroscience/odour-stimulator",
+"commit": "1f7eed6ae493ccd78340ed6ef65006418521add0",
+"licence": "GPL-3.0",
+"paths": [
+"hardware/electronics/spike_n_hold/DIGIKEY_BOM_TEMP.csv"
+]
+},
+{
+"repo": "TEK-Nemesis/2-Channel-OGX360-with-USB-Hub",
+"commit": "df79a49b46d42c56ac85d2cd486841625a254382",
+"licence": "CERN-OHL-P-2.0",
+"paths": [
+"Hardware/BOM (version 1.7).csv"
+]
+},
+{
+"repo": "TSourlas/sound-beam",
+"commit": "b74e59233adc8977484a05d1b6e23d4ccd2dbb2b",
+"licence": "MIT",
+"paths": [
+"boards/main/bom.csv"
+]
+},
+{
+"repo": "TeaRex-coder/hardwareddc",
+"commit": "e55a34e4fcca7e94022cba818e9ed72aeedc6af7",
+"licence": "BSD-3-Clause",
+"paths": [
+"experiments/hardwareddc-aux-mitm/pcbway_production/2026-05-17-13-51-15/hardwareddc-aux-mitm.kicad_pcb_bom.csv"
+]
+},
+{
+"repo": "Team-2404/CANLED",
+"commit": "6a02d8f332fb17ddcaa46a23560eaad3daa1c968",
+"licence": "GPL-3.0",
+"paths": [
+"hardware/docs/BOM.csv"
+]
+},
+{
+"repo": "TechnikWeber/OpenShortWave",
+"commit": "baa4aaf9663b48952f43bba6590e6f75359e0bea",
+"licence": "MIT",
+"paths": [
+"hardware/osw-25w/osw-bom.csv",
+"hardware/osw-5w/osw-bom.csv"
+]
+},
+{
+"repo": "TheAbhishekraj/advika_robot_ws",
+"commit": "390e0eed05b9d53c374778da293998cd1b1d91ca",
+"licence": "MIT",
+"paths": [
+"docs/pcb/pcb_bom.csv"
+]
+},
+{
+"repo": "TheAbhishekraj/advika_robot_ws_v3_4WD",
+"commit": "e5e00f97fbc6c4dab3f7e1339434091b1fabce19",
+"licence": "MIT",
+"paths": [
+"hardware/electronics/advika_bom.csv"
+]
+},
+{
+"repo": "TheusHen/Otariinae",
+"commit": "4eda02acf80e2dba621e0cd5e0791501749a2c81",
+"licence": "MIT",
+"paths": [
+"bom_parts_pcb_mouser.csv"
+]
+},
+{
+"repo": "Thothcraft/thothcraft-apps",
+"commit": "0ae2cbe27bbabc5316acbcfb2bf089dbc997382c",
+"licence": "MIT",
+"paths": [
+"omi/hardware/consumer/bom/omi-bom.csv"
+]
+},
+{
+"repo": "ThunderFly-aerospace/TFESC02",
+"commit": "ebadc1e3b07fe72550e9b7a8ac775bbb66442865",
+"licence": "GPL-3.0",
+"paths": [
+"hw/cam_profi/assembly/TFESC02-bom.csv",
+"hw/cam_profi/assembly/TFESC02-bom_nogroup.csv"
+]
+},
+{
+"repo": "Tinkerbug-Robotics/TinkerRocket",
+"commit": "a642968025827275d25679ffa3c4d6ee4cdc84f3",
+"licence": "GPL-3.0",
+"paths": [
+"hardware/tinker-mantis/bom.csv"
+]
+},
+{
+"repo": "Tobias-DG3YEV/RA-Sentinel",
+"commit": "68d1a817cb840d7ad1e5f42b8ef6b2c4eb229fc1",
+"licence": "GPL-3.0",
+"paths": [
+"RASRF2400WBMC/Hardware/Production/RevB.0/BoM/RASRF2400WBMC_BoM_Rev_B-0.csv"
+]
+},
+{
+"repo": "TrekLink-Team/treklink-firmware",
+"commit": "c32468947b7301960a873070518e55de1d93bee6",
+"licence": "GPL-3.0",
+"paths": [
+".kiro/docs/artifacts/TrekLink_v2.0_Thegioiic_BOM.csv"
+]
+},
+{
+"repo": "Twotoz/C5VRX",
+"commit": "e8f1469c53659db68589fdc4f10cc14ff97ebf9f",
+"licence": "GPL-3.0",
+"paths": [
+"legacy/c5vrx1/hardware/analog-vrx-bom.csv"
+]
+},
+{
+"repo": "Twotoz/C5VRX-archive",
+"commit": "adee56dac7508eebe8e51637575419016d3cd0f3",
+"licence": "GPL-3.0",
+"paths": [
+"hardware/analog-vrx-bom.csv"
+]
+},
+{
+"repo": "Tyler-Ward/stacklight-hardware",
+"commit": "c5c3d2da9106aef4018e4df2063931d22044ef7c",
+"licence": "CC-BY-SA-4.0",
+"paths": [
+"stack-light_BOM.csv"
+]
+},
+{
+"repo": "TylerTucker/BluesClues",
+"commit": "e436c242d244c9f39127e17d0de49c4933a615f9",
+"licence": "GPL-3.0",
+"paths": [
+"ubertooth/src/hardware/ubertooth-zero/ubertooth-zero-bom.csv"
+]
+},
+{
+"repo": "UTHT/pod1-electronics-pcbs",
+"commit": "e509d928ba6e49e79577d3c49967d59a74f3ff95",
+"licence": "MIT",
+"paths": [
+"pcb1/pcb1_components_bom.csv",
+"pcb3/pcb3_components_bom.csv"
+]
+},
+{
+"repo": "UfkuAcik/Basicengine-Projects",
+"commit": "ea30bba7bb42b574b58927359cb6cbc175e704ae",
+"licence": "MIT",
+"paths": [
+"hardware/bom/basic_engine_rev2_bom.csv"
+]
+},
+{
+"repo": "Usrnmna/DarkMatterGateway",
+"commit": "5b2075312bb009317a0f7f5f21d6ea7044f71fde",
+"licence": "GPL-3.0",
+"paths": [
+"hardware/bom.csv"
+]
+},
+{
+"repo": "VictorI76/InkTime",
+"commit": "9bc41445105a586671538a9389e1d2f564e61319",
+"licence": "GPL-3.0",
+"paths": [
+"Manufacturing/BOM.bom.csv"
+]
+},
+{
+"repo": "WKDev/designhouse",
+"commit": "b27cf017b92bf5b5ab46b14d45cc01199392af82",
+"licence": "MIT",
+"paths": [
+"01-stm32g474-board/archive/A9-R1-before-preflight/BOM.csv",
+"01-stm32g474-board/bom/revisions/BOM-JLCPCB-A4.csv",
+"01-stm32g474-board/bom/variants/BOM-USB_PD.csv"
+]
+},
+{
+"repo": "XiaotianGuan/MicroPro-RP2040",
+"commit": "ed071de9bf6664c28e29e2f586991138782fcae9",
+"licence": "CC-BY-SA-4.0",
+"paths": [
+"MicroPro-RP2040-BOM.csv"
+]
+},
+{
+"repo": "aaronw2/led-controller-wrover32",
+"commit": "dcbfe3acae1feefb71943dd1ce9cd10b1bf85aed",
+"licence": "MIT",
+"paths": [
+"led-controller-wrover32/BOM/BOM-3.7.csv",
+"led-controller-wrover32/BOM/BOM.csv"
+]
+},
+{
+"repo": "aaryangupta/pygmy-dev",
+"commit": "c4e083d9d5baba70d94670c95931583ce29fa3a0",
+"licence": "MIT",
+"paths": [
+"pygmy-sdk/quick-feather-dev-board/doc/quickfeather-board-BOM-by-layer.csv"
+]
+},
+{
+"repo": "abeisgoat/SHIPx86",
+"commit": "ae30fd555be9caefaea56a4288d90bf3efcee506",
+"licence": "MIT",
+"paths": [
+"cart_reader/cart_reader_usb_bom.csv"
+]
+},
+{
+"repo": "abetusk/8bitheart",
+"commit": "f08321e2f8a2a2cb17205dcf8b83cab2ebb08d9b",
+"licence": "AGPL-3.0",
+"paths": [
+"BOM.csv"
+]
+},
+{
+"repo": "absmach/synth",
+"commit": "7b5acea05da7d531d85d9a99e5f2b8a5b9e8db92",
+"licence": "Apache-2.0",
+"paths": [
+"qualification/class-a/protected-power-entry/fab/bom.csv",
+"qualification/class-c/ice40-bga-node/fab/bom.csv",
+"qualification/class-c/ice40-sdram-node/fab/bom.csv"
+]
+},
+{
+"repo": "advil400/pocket-player",
+"commit": "f17fa70ae91cf3c7fc9f5c843ae589822c3b0b93",
+"licence": "CERN-OHL-S-2.0",
+"paths": [
+"hardware/pcb/bom.csv"
+]
+},
+{
+"repo": "aezrapour/RINSIGHT",
+"commit": "1f750c0a88f530b6f5b13f517a6d5e7c7798bf01",
+"licence": "MIT",
+"paths": [
+"electronics_and_firmware/OSSG_v0p3/BOM_draft.csv",
+"electronics_and_firmware/OSSG_v0p3/OSSG_BOM.csv",
+"electronics_and_firmware/OSSG_v0p3/OSSG_v0p3_BOM.csv"
+]
+},
+{
+"repo": "ai-systems-lab/MemArdBoard",
+"commit": "540ae65eee1c722b8465fbbb46600562a5c2705d",
+"licence": "MIT",
+"paths": [
+"docs/BOM_UNO_COMM_FLOOR.csv"
+]
+},
+{
+"repo": "aijayadams/wayzn-afterlife",
+"commit": "a41457f4b134ccd7778d3e6456bd763e99b18f3c",
+"licence": "MIT",
+"paths": [
+"hardware/carrier/fab/order-bom.csv"
+]
+},
+{
+"repo": "ajokela/jes68k",
+"commit": "e89ecfc1c88ae1ef75186743778f09427c6c00ec",
+"licence": "MIT",
+"paths": [
+"hardware/cart_dock_genesis/fab/pcbway/jes_dg64_bom.csv",
+"hardware/fab/pcbway/jes16_rev01_bom.csv"
+]
+},
+{
+"repo": "akramali/FSK_USB_Gateway",
+"commit": "2d2f47f7ebd0c06eff1fdbd13b2879a646bdcc1d",
+"licence": "Apache-2.0",
+"paths": [
+"hardware/FSK_USB_Gateway_BOM.csv"
+]
+},
+{
+"repo": "akramali/element-pro",
+"commit": "d2945a8bda5ee119344d8a21d467722d00cbb5d3",
+"licence": "Apache-2.0",
+"paths": [
+"hardware/BOMs/Touchstone_BOM_SMD_seeed.csv"
+]
+},
+{
+"repo": "alberthchau/capstone31lipsync",
+"commit": "750315a3e5a309dc0b356211af19cfd99585cd57",
+"licence": "GPL-3.0",
+"paths": [
+"LipSync_BOM.csv"
+]
+},
+{
+"repo": "alejandrodock/polaris-isac-reconfigurable-antenna",
+"commit": "613369790d6b93aeac89f04e6a01f79ddfbc2ea3",
+"licence": "MIT",
+"paths": [
+"hardware/KiCad_v2_Tuned_ANSYS/03_PCB_CTRL_STM32_FR4_v2/Manufacturing_JLCPCB/BOM_PCB_CTRL_STM32_v2_JLCPCB.csv",
+"hardware/Manufacturing_Docs/BOM_Fabricacion_JLCPCB_PCBWay.csv"
+]
+},
+{
+"repo": "alexandrumot/SAVITAR-V2-LFR",
+"commit": "33fbc5cd43492b8bc5d26f21037e572d5a07c295",
+"licence": "CC-BY-SA-4.0",
+"paths": [
+"BOM/SAVITAR_V2_BOM.csv",
+"BOM/archive/SAVITAR_V2_BOM_old.csv"
+]
+},
+{
+"repo": "alpha-tuning/ALPHA-QM1-QM2",
+"commit": "c2c97ed1f8bf2ef6719aae2acf2438e1766f1ddd",
+"licence": "CC-BY-SA-4.0",
+"paths": [
+"BOM/BOM.csv"
+]
+},
+{
+"repo": "amanda-matthes/snappergps_bird_variant",
+"commit": "3a7b7ce706b17fbb0199fcb79a0656ac0c7645e9",
+"licence": "Apache-2.0",
+"paths": [
+"BOM.csv"
+]
+},
+{
+"repo": "amchagas/Flypi",
+"commit": "ed854abd75b9fc5c31330807f35084579e23a9c3",
+"licence": "GPL-2.0",
+"paths": [
+"PCB/flypi_pcb_kicad/1-click-bom.csv"
+]
+},
+{
+"repo": "amchagas/fast-response-diode",
+"commit": "1c7b84c8df4e3d82264740592276ed6d9faeedad",
+"licence": "GPL-3.0",
+"paths": [
+"fast_diode_pcb/1-click-bom.csv"
+]
+},
+{
+"repo": "amigalisa/Agnus-Buddy",
+"commit": "53ab6ee361e18ffd988ae24ace98842a199b9327",
+"licence": "CERN-OHL-S-2.0",
+"paths": [
+"bom.csv"
+]
+},
+{
+"repo": "anhenaobe/Sonometro",
+"commit": "b0ca6d85963472a1b367efa2a0430b25e6cae10c",
+"licence": "GPL-3.0",
+"paths": [
+"hardware/bom.csv"
+]
+},
+{
+"repo": "anhenaobe/industrial-comunication-gateway",
+"commit": "12ef27b619c88388e03a40b9ef3b164344f9e9c0",
+"licence": "GPL-3.0",
+"paths": [
+"deliverables/BOM.csv"
+]
+},
+{
+"repo": "animalfactoryamplification/poca",
+"commit": "c1ae58c899ce30e93bb573e647dba98e7ac226ea",
+"licence": "MIT",
+"paths": [
+"Poca Filter/PocaFilter_BOM.csv",
+"Poca LFO/PocaLFO_BOM.csv"
+]
+},
+{
+"repo": "ansemjo/chronovfd",
+"commit": "5da03cc14b8b35b01c1cd466b75e8b8725cf60cd",
+"licence": "CERN-OHL-P-2.0",
+"paths": [
+"sandwich/boards/clockcore_bom.csv"
+]
+},
+{
+"repo": "antmicro/arty-expansion-board",
+"commit": "715431bdda7c410146e381fa4a3a8fe375c77611",
+"licence": "Apache-2.0",
+"paths": [
+"doc/arty-a7-expansion-BOM-by-layer.csv",
+"doc/arty-a7-expansion-BOM-populated.csv"
+]
+},
+{
+"repo": "antmicro/snickerdoodle-hdmi-breakout",
+"commit": "9db37622e9689cb15c963ae09098debdce183cd1",
+"licence": "Apache-2.0",
+"paths": [
+"doc/snickerdoodle-hdmi-breakout-BOM-by-layer.csv",
+"doc/snickerdoodle-hdmi-breakout-BOM-populated.csv"
+]
+},
+{
+"repo": "antmicro/ultrascale-plus-processing-module",
+"commit": "8e71dc712335f34c49cdd4c68274371a19d75aa1",
+"licence": "Apache-2.0",
+"paths": [
+"Documentation/Ultrascale-Processing-Module-Rev.3.3.1-bom.csv"
+]
+},
+{
+"repo": "apoluekt/OpenRPNCalc",
+"commit": "3f0fa30da2169d812fc64f5f367f27ffaa6310c6",
+"licence": "CERN-OHL-P-2.0",
+"paths": [
+"Hardware/production/main.kicad_pcb_bom.csv"
+]
+},
+{
+"repo": "arthurbenemann/OPA_PHONO",
+"commit": "7c196cd6e19ce832323b454104b4f6ae3789b60e",
+"licence": "GPL-3.0",
+"paths": [
+"PCB/OPA_PHONO.bom.csv"
+]
+},
+{
+"repo": "astrixgame/open-dc-ups",
+"commit": "79ffbea57d5024e4d7a9227b4ea23ef9924c8a36",
+"licence": "CERN-OHL-S-2.0",
+"paths": [
+"addons/dell-t140-psu/bom.csv"
+]
+},
+{
+"repo": "astroACR/lora-beacon",
+"commit": "543e94ee0554f77a1d6cfc30e4738c2a7645b262",
+"licence": "GPL-3.0",
+"paths": [
+"hardware/rev-b/bom.csv"
+]
+},
+{
+"repo": "atrex66/io-samurai",
+"commit": "bf1a5b1d62ad30de3403a32a2dffd86441bfee29",
+"licence": "MIT",
+"paths": [
+"hardware/io-samurai.kicad_pcb_bom.csv"
+]
+},
+{
+"repo": "attoparsec/TruthTable",
+"commit": "6ae2c7ed53d2eeb5352f7296336562cfdbb5ed82",
+"licence": "CC0-1.0",
+"paths": [
+"Bom.csv"
+]
+},
+{
+"repo": "awklau/SimpleClock",
+"commit": "8d873799d61f183b802b6d58a2f8b1cc729c7a0c",
+"licence": "MIT",
+"paths": [
+"hardware/production/bom.csv"
+]
+},
+{
+"repo": "azasypkin/kroneum",
+"commit": "a6af6f91d12d2eb5daeab3a7beddac1410376e57",
+"licence": "MIT",
+"paths": [
+"hw/pcb/Rev_0.6/kroneum_bom.csv"
+]
+},
+{
+"repo": "balazsbencs/ardor",
+"commit": "ca92bf7e7cf21b6153831066a3ee11b262ebe6b5",
+"licence": "MIT",
+"paths": [
+"hardware/ardor-io-revc/BOM.csv"
+]
+},
+{
+"repo": "barbeque/jaguar-av-to-genesis-2-av",
+"commit": "651b7b59166e62a99341006b1e8470beffcc861d",
+"licence": "MIT",
+"paths": [
+"v0.1-bom.csv"
+]
+},
+{
+"repo": "bdring/Basic_OLED_CNC_IO_MODULE",
+"commit": "9a121e53d2703fc3ce6780cb8582de4a9e4ad830",
+"licence": "MIT",
+"paths": [
+"gerbers/V1/BOM.csv"
+]
+},
+{
+"repo": "beagleboard/beagleplay",
+"commit": "7a59a98ae27dc4fd9e2bd8975ff90cdb44a366ea",
+"licence": "CC-BY-4.0",
+"paths": [
+"BeaglePlay_bom.csv"
+]
+},
+{
+"repo": "beagleboard/beaglev-ahead",
+"commit": "6b56e2d69485c375c5912eaa2791f79f1d089c07",
+"licence": "CC-BY-4.0",
+"paths": [
+"design/202003615_PCBA_BeagleVAhead_A11_Design-BOM.csv",
+"design/BeagleV-Ahead_BOM.csv"
+]
+},
+{
+"repo": "beagleboard/pocketbeagle",
+"commit": "d793a63f48dd3041e333362d5ec870377d255f89",
+"licence": "CC-BY-4.0",
+"paths": [
+"PocketBeagle_BOM.csv"
+]
+},
+{
+"repo": "benchuk/SmartHomeDIY",
+"commit": "8e4f80c624b930052f0149963c685a625419c97a",
+"licence": "MIT",
+"paths": [
+"SmartHome/arduino_stations/IR/IR360/rev-d-status-led/kicad-project-revD/bom/ir360-revD-bom.csv"
+]
+},
+{
+"repo": "bgates747/agon-extender",
+"commit": "0f0c26a3216ac3ccdc998cbeb25d524e231ddaa9",
+"licence": "GPL-3.0",
+"paths": [
+"hardware/designs/light2-harness-r02/bom.csv"
+]
+},
+{
+"repo": "bgrubbs1/meshnode-s3-91",
+"commit": "41905b9bd7426e615730c61fd8d5b0a912f05177",
+"licence": "CERN-OHL-S-2.0",
+"paths": [
+"fab/meshnode-s3-915-bom.csv"
+]
+},
+{
+"repo": "biancapopescu0411/ebook-reader",
+"commit": "65230d2d68287a67db728372624e60e6c8404bd6",
+"licence": "GPL-3.0",
+"paths": [
+"Manufacturing/bom.csv"
+]
+},
+{
+"repo": "bjornhbengtsson/AHPR-Electrical-Boards",
+"commit": "e2dcfd4fd348ed155f7a6cbf1bf86dd30fe004df",
+"licence": "CERN-OHL-P-2.0",
+"paths": [
+"AHPR_Power_Management_and_Controls_Board_Rev3/BOM.csv"
+]
+},
+{
+"repo": "bkuschak/kegerator_mod",
+"commit": "fc6e7e574f7eacf127e32fc3d1170f7254762fa8",
+"licence": "MIT",
+"paths": [
+"hardware/BOM.csv"
+]
+},
+{
+"repo": "blues/note-hardware",
+"commit": "1c67014b33bc4b0536b88b34217d19b18b3a3155",
+"licence": "MIT",
+"paths": [
+"Cygnet/v1.2/KiCad_format/validation/bom-kicad.csv",
+"Notecarrier-CX/v1.7/KiCad_format/validation/bom-kicad.csv"
+]
+},
+{
+"repo": "bobberdolle1/SkySweep32",
+"commit": "59a1b28d3c8178f3d86d0cc99987a1a656a1b72d",
+"licence": "GPL-3.0",
+"paths": [
+"hardware/rev_c/manufacturing/bom.csv",
+"hardware/rev_c/manufacturing/bom_fitted.csv"
+]
+},
+{
+"repo": "borgel/sympetrum-v2",
+"commit": "adb39f72cde3bd12c6f9a885d8f3a2cded4c36ad",
+"licence": "MIT",
+"paths": [
+"Hardware/FF1.1/BOM/ff1.1-bom.csv"
+]
+},
+{
+"repo": "bread-modular/big-modular",
+"commit": "4522675f59bb5634c710bb7c8328264843df9761",
+"licence": "MIT",
+"paths": [
+"modules/usb-audio-max/jlcpcb/main/carrier/bom.csv",
+"modules/usb-audio-max/jlcpcb/mcu/board/bom.csv",
+"modules/usb-audio/jlcpcb/main/assembly/bom.csv"
+]
+},
+{
+"repo": "bread-modular/bread-modular",
+"commit": "b47ff0a42f4c29752885d1192e29aa3045463bba",
+"licence": "MIT",
+"paths": [
+"modules/32bit-5v/production/bom.csv",
+"modules/32bit-5v/production/full/bom.csv"
+]
+},
+{
+"repo": "bschulz1701/Project-Haar-Primal",
+"commit": "40e4dc74621795491c76be0f9c3889ea2e897495",
+"licence": "CC-BY-SA-4.0",
+"paths": [
+"Production/Legacy/Haar_Primal_HardMount_0v1_BoM.csv"
+]
+},
+{
+"repo": "bschulz1701/Project-Palmer",
+"commit": "a181beeaa258f55dadde5a0a9b45f2248bbd5a64",
+"licence": "CC-BY-SA-4.0",
+"paths": [
+"Hardware/RemoteBoard_BoM.csv"
+]
+},
+{
+"repo": "bsikar/ra8-hardware",
+"commit": "fa71f895cb1b87309c2fd2fb8dd521153ecfbeab",
+"licence": "MIT",
+"paths": [
+"ra8-dap-ereader/exports/ra8-dap-ereader_rev1_bom.csv"
+]
+},
+{
+"repo": "cHemingway/circuitgen_benchmarks",
+"commit": "17cb25c5f8ac73f163e2a99b23f16c459b0596ff",
+"licence": "MIT",
+"paths": [
+"results/jobs/circuitgen-merged/earlier-opus-5.5-tscircuit/artifacts/app/output/bom.csv"
+]
+},
+{
+"repo": "cHemingway/llm_comparison_benchmarks",
+"commit": "007aba24b08b9b0a4244145b8235b399e14cce5a",
+"licence": "MIT",
+"paths": [
+"benchmarks/circuitgen/scoring/earlier/fable-5.2-kicad/bom.csv"
+]
+},
+{
+"repo": "cadbuildr/electronics",
+"commit": "a6b7a712e9e29d08bbb062d78f74b958593ce74f",
+"licence": "MIT",
+"paths": [
+"cadbuildr/electronics/data/parts.csv"
+]
+},
+{
+"repo": "calphool/TRS80MXS",
+"commit": "7a034e752c96a83e43ed5fe5c5dabde2e8a8b0e9",
+"licence": "MIT",
+"paths": [
+"eaglecad/modular_expansion_system_base.bom.csv"
+]
+},
+{
+"repo": "ch3p4ll3/HeartLamp",
+"commit": "aa418fbb9e42de63a71c3a43e4aba70920fd8f8c",
+"licence": "GPL-3.0",
+"paths": [
+"pcb/BOM/BOM.csv"
+]
+},
+{
+"repo": "charlescbostwick/Khaydarin-Neuralisk",
+"commit": "7a694f3a5412c0ac395d15791b9eedac3010c483",
+"licence": "MIT",
+"paths": [
+"Headset/ESP32-Prototype-8Electrode/BOM/Controller Board v2 BOM.csv"
+]
+},
+{
+"repo": "colbsa/Electronics-Merit-Badge-Kit",
+"commit": "6b643d32f4a066edee7a3e90ada72ef6a4d5000c",
+"licence": "CERN-OHL-S-2.0",
+"paths": [
+"Production/RFSR_ElectronicsMeritBadgeKit-BOM.csv"
+]
+},
+{
+"repo": "conol-ai/openwalkietalkie",
+"commit": "f0c67891069a344fe813785faed8e9261fb8d81b",
+"licence": "MIT",
+"paths": [
+"hardware/rev-b/main/assembly/bom.csv"
+]
+},
+{
+"repo": "consolesunleashed/sony-playstation-multi-output-frequency-oscillator",
+"commit": "530274e4366614e2eb241fcbd86b58d03ff5adf3",
+"licence": "GPL-2.0",
+"paths": [
+"BOM.csv"
+]
+},
+{
+"repo": "cypamigon/atmos_fc",
+"commit": "bac243d4b8d0a342d87a6ac6bb0261c81d297d16",
+"licence": "MIT",
+"paths": [
+"hardware/assembly/atmos_fc_bom.csv"
+]
+},
+{
+"repo": "dancinlab/hexa-lang",
+"commit": "f40b1132162adead42249763b0f38666b5d93112",
+"licence": "MIT",
+"paths": [
+"firmware/boards/rtsc/firmware/eda/bom_kicad.csv",
+"firmware/boards/space/firmware/board/dxa_01/BOM.csv",
+"firmware/boards/space/firmware/board/orbit_01/BOM.csv"
+]
+},
+{
+"repo": "dancinlab/hexa-space",
+"commit": "c8669429850c0e3717b96e2d61e6fdedfcb4753e",
+"licence": "MIT",
+"paths": [
+"firmware/board/dxa_01/BOM.csv"
+]
+},
+{
+"repo": "danromero1/Mixed-Signal-Guitar-Effects-Pedal",
+"commit": "261c67e56ba189b1bc8e1d76c83ae7d91447103e",
+"licence": "MIT",
+"paths": [
+"hardware/bom/Nemesis_MixSigPCB_BOM.csv"
+]
+},
+{
+"repo": "dcgibbons/switchbot",
+"commit": "63755ca103f789fc39571ea07d725d5968a42a0f",
+"licence": "MIT",
+"paths": [
+"docs/BOM.csv",
+"hardware/docs/bom.csv"
+]
+},
+{
+"repo": "dev2703/bipedal_duck",
+"commit": "e81af3af379bf407e7d79ee688dd16b76845ca98",
+"licence": "Apache-2.0",
+"paths": [
+"electronics/kicad/edge_bom.csv"
+]
+},
+{
+"repo": "dgerb/PicrogridE",
+"commit": "773d82cd536732362a42b3ae1d7f9cfc3f58a279",
+"licence": "MIT",
+"paths": [
+"AtverterE/BOM_vE1r5_Digikey_2x.csv"
+]
+},
+{
+"repo": "dhairyashah1/USBee32-S2",
+"commit": "7df962fd468293ca736b9269ad6fd7c3352ca15b",
+"licence": "MIT",
+"paths": [
+"1-click-bom.csv"
+]
+},
+{
+"repo": "dkramnik/Eagle-Public",
+"commit": "6b704f14d20cd1817722b3d41b26f0c93cac3f32",
+"licence": "GPL-3.0",
+"paths": [
+"meng-spad-quenching/active-quenching/aqc-rev3/aqc-rev3-bom-export.csv"
+]
+},
+{
+"repo": "dotcypress/shim",
+"commit": "92247ba3f84708717527e44f1ec133b734d89aad",
+"licence": "Apache-2.0",
+"paths": [
+"docs/bom.csv"
+]
+},
+{
+"repo": "dparisoe/RadarGun",
+"commit": "a99fd8b34533b69f187ea8fe95a8c6e5d11fb9e8",
+"licence": "MIT",
+"paths": [
+"digikey_bom.csv"
+]
+},
+{
+"repo": "draarivpatel-ui/blare-clock",
+"commit": "893dcc7fef1e9aad56efbad306ccc5d9f79053ad",
+"licence": "MIT",
+"paths": [
+"pcb/bom.csv"
+]
+},
+{
+"repo": "draarivpatel-ui/hackpad",
+"commit": "cb3e583c0820b44beb4e03831c8587d698ec4bc2",
+"licence": "MIT",
+"paths": [
+"pcb/bom.csv"
+]
+},
+{
+"repo": "dunglt69/ewids-16",
+"commit": "a0a923b48eaaf441c88d4c01a46681955cc05ca2cde59e2faf2c34f61464c65b",
+"licence": "Apache-2.0",
+"paths": [
+"hardware/esp32s3_breadboard_wids_bom.csv"
+]
+},
+{
+"repo": "embeddedos-org/ePhysicalAI-PCB-Hardware-Designs",
+"commit": "794ae124359f187f3b8d1e294ba3272f61627f5f",
+"licence": "MIT",
+"paths": [
+"eSmartCity_CAD_Design/waste_management/bom.csv",
+"eTransport_CAD_Design/rail_systems/bom.csv",
+"eosHealth_CAD_Design/HEALTH-BAND-Neuro/bom.csv"
+]
+},
+{
+"repo": "energy-iot/meshems",
+"commit": "ffaa1c1b482a50fe48e8e42601b86cb812dbe818",
+"licence": "CERN-OHL-W-2.0",
+"paths": [
+"bom/20260716_MeshEMS_V3_BOM_woCSEnergyMeter - BOM.csv"
+]
+},
+{
+"repo": "enzocoralc/Tiny20",
+"commit": "95e7ea9c51201944daad9ef58bb01bd473f69378",
+"licence": "AGPL-3.0",
+"paths": [
+"tiny20/xiao/Tiny20BOM.csv"
+]
+},
+{
+"repo": "erenmeren/maratus-hardware",
+"commit": "fb92b79524e4730ee1cdec94296c5057cd99b896",
+"licence": "Apache-2.0",
+"paths": [
+"hardware/inputs/archive-5c089de/maratus-core-bom-preliminary.csv"
+]
+},
+{
+"repo": "essen48183/MinAI",
+"commit": "2c282a8ae754835647be57204e0dc630db9f4b63",
+"licence": "MIT",
+"paths": [
+"analog-sidequest/stage0_5-hardware/Stage0_5-bom.csv"
+]
+},
+{
+"repo": "eulerlab/open-visual-stimulator",
+"commit": "c628fb573bcde3dd4c0369f16222ea2575973ced",
+"licence": "MIT",
+"paths": [
+"boards/mosfet_circuit/1-click-bom.csv",
+"boards/mosfet_circuit_plus_voltage_regulator/1-click-bom.csv"
+]
+},
+{
+"repo": "fablabbcn/smartcitizen-kit-gases-pro-board",
+"commit": "ffdb0bc9b76d6bd9d8732966f34968b3d14020a8",
+"licence": "GPL-3.0",
+"paths": [
+"hardware/SCK_2.0_GASES_PRO_BOARD_rev3/SCK_2.0_GASES_PRO_BOARD_BOM.csv"
+]
+},
+{
+"repo": "fcjr/restorekit",
+"commit": "619181d7b0bb1c673c4eb008c366e527f0bc273f",
+"licence": "Apache-2.0",
+"paths": [
+"hardware/dongle-lite/mfg-jlcpcb/bom.csv",
+"hardware/dongle-pro/mfg-jlcpcb/bom.csv",
+"hardware/dongle-probe/mfg-jlcpcb/bom.csv"
+]
+},
+{
+"repo": "feigefabian562-collab/SlabBoard",
+"commit": "e2ab8171f55b298512fd317afe0ff49945023685",
+"licence": "Apache-2.0",
+"paths": [
+"boards/v24/EPYC_Lane_Backplane/bom.csv",
+"bom/boards/SlabPWR_bom.csv"
+]
+},
+{
+"repo": "feilipu/yaz180",
+"commit": "17bcb97c36b290c6ccec2bbf2237bf7d6dfe84c9",
+"licence": "GPL-3.0",
+"paths": [
+"docs/YAZ180_V21_BOM_PARTS.csv",
+"docs/YAZ180_V21_BOM_VALUES.csv"
+]
+},
+{
+"repo": "festlv/isc0901b0-breakout",
+"commit": "5ce755e259bc9ff79364208acaba87507a89e199",
+"licence": "MIT",
+"paths": [
+"isc0901b0-breakout_bom_.csv"
+]
+},
+{
+"repo": "festlv/rioctrl-hw",
+"commit": "50414c599eb4ff72c13b71ffc049557b74e9cd7c",
+"licence": "CERN-OHL-S-2.0",
+"paths": [
+"rioctrl-spindle/outputs/rioctrl-spindle-v1.0/bom-rioctrl-spindle.csv",
+"rioctrl-stepdir4/outputs/rioctrl-stepdir4-v1.0/bom-rioctrl-stepdir4.csv",
+"rioctrl-stepdir4/outputs/rioctrl-stepdir4-v1.1/bom-rioctrl-stepdir4.csv"
+]
+},
+{
+"repo": "flitfancy/Existime",
+"commit": "bf9f32f0f8235617d4ca270f778e2e49adbfe6b1",
+"licence": "MIT",
+"paths": [
+"projects/SICK/02-BOM/lite-drv8876/SICK-Lite-BOM-native-utf8.csv"
+]
+},
+{
+"repo": "florian-ariasu/openbook-e-reader",
+"commit": "239a41e0f7fb3d209dae70402aed09493ada93f9",
+"licence": "GPL-3.0",
+"paths": [
+"Manufacturing/BOM.csv"
+]
+},
+{
+"repo": "foukouda/FieldLink-Card",
+"commit": "56210955435d1af1f4450341061d91847e5ab784",
+"licence": "CERN-OHL-P-2.0",
+"paths": [
+"Manufacturing/Assembly/FieldLink-Card_rev-A-bom.csv"
+]
+},
+{
+"repo": "foukouda/OPEN_PHASE",
+"commit": "dc04b1efeb2ba20f43a0dc54d7692e2bfc5db845",
+"licence": "CERN-OHL-P-2.0",
+"paths": [
+"Manufacturing/Assembly/OPEN_PHASE-bom.csv"
+]
+},
+{
+"repo": "foukouda/OPEN_TEMP",
+"commit": "3538da7366501f5c2e390a751bf25266920bb460",
+"licence": "CERN-OHL-P-2.0",
+"paths": [
+"Manufacturing/Assembly/OPEN_TEMP-bom.csv"
+]
+},
+{
+"repo": "franzenhof/lorawan-water-node",
+"commit": "33fc6efe418bf5ec487a4d43e55b404faaf27a83",
+"licence": "MIT",
+"paths": [
+"pcb/v1.0/production/lorawan-water-node-v1.0-bom-jlcpcb.csv"
+]
+},
+{
+"repo": "fredriknk/esp-motioncontroller",
+"commit": "9f8b38ffb444d5c88a5da5e7e23eeeffb3673784",
+"licence": "MIT",
+"paths": [
+"PRODUCTION/esp-motioncontroller/esp-motioncontroller_bom.csv"
+]
+},
+{
+"repo": "fredriknk/ssense-lte",
+"commit": "2fee1bd202ffa110d0b7648cd89ce146a1e2f99b",
+"licence": "MIT",
+"paths": [
+"CAD/ssense-lte/pcbway_production/2025-04-23-12-58-37/Methanesense.kicad_pcb_bom.csv",
+"CAD/ssense-lte/pcbway_production/2025-04-24-13-26-15/Methanesense.kicad_pcb_bom.csv"
+]
+},
+{
+"repo": "georgesleen/microcouple",
+"commit": "5c219c0d0732c0b3ed87c7775cf17dfcf3bd05ff",
+"licence": "MIT",
+"paths": [
+"production/microcouple-bom.csv",
+"production/microcouple_JLC_BOM.csv"
+]
+},
+{
+"repo": "georgestephanis/pi-cemaker",
+"commit": "969bc8d6faf24730878ad339cce30278760ddcc2",
+"licence": "CERN-OHL-S-2.0",
+"paths": [
+"hw-v2/pi-ups-v2-bom.csv"
+]
+},
+{
+"repo": "georgestephanis/power-monitor",
+"commit": "e8fa2b8080f10d96e594978df467102d7855cd7d",
+"licence": "MIT",
+"paths": [
+"hw/power-monitor-tht-bom.csv"
+]
+},
+{
+"repo": "glennswest/servo1",
+"commit": "ac79b4edcc69d4961a14c9077e9e79d5575fd4bc",
+"licence": "GPL-3.0",
+"paths": [
+"doc/Servo-bom.csv"
+]
+},
+{
+"repo": "gobabygocarswithjoysticks/gbg-pcb",
+"commit": "be05ae19813f9627d185a37bd11d5a55aa83b400",
+"licence": "MIT",
+"paths": [
+"PCB_production/BOM-with-DNP.csv",
+"PCB_production/BOM-without-motor-battery-connectors.csv",
+"PCB_production/BOM.csv"
+]
+},
+{
+"repo": "gomond/EDM_Power",
+"commit": "2806021d48f8fc76fb4e8c649af149ce859bb80d",
+"licence": "GPL-3.0",
+"paths": [
+"gerbers/assembly/control_BOM_jlcpcb.csv",
+"gerbers/assembly/ignition_BOM_jlcpcb.csv",
+"gerbers/assembly/main_BOM_jlcpcb.csv"
+]
+},
+{
+"repo": "grant-cox/KLON",
+"commit": "45731fe5df1519376368f59bf0bd5dacb294d80e",
+"licence": "MIT",
+"paths": [
+"KLON_bom_1.0.csv"
+]
+},
+{
+"repo": "grantbreaksthings/corruptcore",
+"commit": "3decb3f13fa6b58bb9702cb6750f4a485686f712",
+"licence": "GPL-3.0",
+"paths": [
+"Corrupt_Core_BOM.csv"
+]
+},
+{
+"repo": "greatscottgadgets/ubertooth",
+"commit": "d6d7cc60526bd7e1109a8aa725369d5c74d16507",
+"licence": "GPL-2.0",
+"paths": [
+"hardware/ubertooth-zero/ubertooth-zero-bom.csv"
+]
+},
+{
+"repo": "gunnchOS3k/gunnchos-hardware-industrial-design",
+"commit": "1b837119eb232b841a8c210a64af8d259385cb1e",
+"licence": "MIT",
+"paths": [
+"device_designs/edge_io_rings/manufacturing/ASSEMBLY_BOM.csv"
+]
+},
+{
+"repo": "gyuhooo/esp32-hdmi-quad-splitter",
+"commit": "6954461675ca917c95eea20ddabdce9ce6f9ad7f",
+"licence": "MIT",
+"paths": [
+"hardware/quad_hdmi_tx/bom.csv",
+"hardware/quad_hdmi_tx/bom_grouped.csv"
+]
+},
+{
+"repo": "hackerspacesv/RIOT-hardware",
+"commit": "c4a3923ae68ff62421974cfd75f3593d3ab389fe",
+"licence": "Apache-2.0",
+"paths": [
+"NodeBOM.csv"
+]
+},
+{
+"repo": "haddoc/mri-preamplifiers",
+"commit": "01703824069c2bbe3ac146e310c54bc39d5d8564",
+"licence": "MIT",
+"paths": [
+"tav541_30mhz/BOM.csv"
+]
+},
+{
+"repo": "hiteshbhoyar03/electronic-speed-controller-v1",
+"commit": "a95f4c6c83beb9d6cfe7affeb008fd7c7de038af",
+"licence": "MIT",
+"paths": [
+"documentation/esc Nexperia BOM.csv",
+"documentation/esc Toshiba BOM.csv"
+]
+},
+{
+"repo": "hiteshbhoyar03/fpv-flight-controller-v4",
+"commit": "95bdb129393bf00f95d4f6df8dd7de6cf8f0dd4d",
+"licence": "MIT",
+"paths": [
+"documentation/fpv fc BOM.csv"
+]
+},
+{
+"repo": "hnz1102/sdcdmux-emmc",
+"commit": "573e50cb98296a979f30b1bcc659c0c306f2cfde",
+"licence": "MIT",
+"paths": [
+"hardware/emmc-version/bom.csv"
+]
+},
+{
+"repo": "hpeyerl/evj55",
+"commit": "f9f883ca897f055e1b0240bfe62e30138b4ac52f",
+"licence": "BSD-2-Clause",
+"paths": [
+"rendered/evj-55.plan_bom.csv"
+]
+},
+{
+"repo": "hsfl/artemis-hardware",
+"commit": "bcc649cf7932dcc410f8a594213383fb84e68d47",
+"licence": "MIT",
+"paths": [
+"Eagle Designs/Antenna Board/Antenna Board v2 BOM.csv",
+"Eagle Designs/OBC/BBB_OBC v3/BOM (OBC v3).csv"
+]
+},
+{
+"repo": "i2cjak/Quad_Power_Profiler",
+"commit": "06921f647a34a17271e835d2c900a063be787716",
+"licence": "CERN-OHL-P-2.0",
+"paths": [
+"mfg/quad_power_profiler/bom.csv"
+]
+},
+{
+"repo": "iandchasse/silkscreen-pcb",
+"commit": "f111ee719efa5462f153375f9c36fe331b275ad7",
+"licence": "CERN-OHL-S-2.0",
+"paths": [
+"fabrication/BOM_handbuild_digikey.csv",
+"production/other_fabs/pcbway_bom.csv"
+]
+},
+{
+"repo": "idlehandsdev/volumetric_display",
+"commit": "9b4e4c4f5742471eab3c74e2b85005678db4b720",
+"licence": "CC-BY-SA-4.0",
+"paths": [
+"TENEX_BOM.csv"
+]
+},
+{
+"repo": "ieee-wpi/pcb",
+"commit": "870fca6199d750097f5f9fd41edcc0319c8a3a81",
+"licence": "CC-BY-SA-4.0",
+"paths": [
+"datasheets/digikey_bom.csv"
+]
+},
+{
+"repo": "ihsan-sa/hwde-boards",
+"commit": "d4c935b800fd24233f383796989f4a4f98106e91",
+"licence": "MIT",
+"paths": [
+"PCB-0015-B_g0-sense/fab/BOM-full.csv",
+"PCB-0024-A_lumina-flash/fab/PCB-0024-A_lumina-flash_BOM_digikey.csv",
+"PCB-0024-A_lumina-flash/fab/PCB-0024-A_lumina-flash_BOM_mouser.csv"
+]
+},
+{
+"repo": "ilolis/Automotive-non-adaptive-Cruise-Control",
+"commit": "e4a560de1ab30e25c2c88771b984dca1dbdb8783",
+"licence": "MIT",
+"paths": [
+"Kicad Schematics/Micra Cruise Control Schemantics.csv"
+]
+},
+{
+"repo": "im-tomu/fomu-hardware",
+"commit": "9fdebede731c1d963335d65d25c7663cb934f925",
+"licence": "CC-BY-SA-4.0",
+"paths": [
+"archive/evt/releases/evt3/gerber/tomu-fpga-bom.csv",
+"archive/evt/releases/evt3b/gerber/tomu-fpga-bom.csv",
+"archive/pvt/releases/pvt1/gerber/tomu-fpga-bom.csv"
+]
+},
+{
+"repo": "im-tomu/tomu-hardware",
+"commit": "82dee8e32ebf79712f4e99fa3542675b8a289a3f",
+"licence": "CC-BY-SA-4.0",
+"paths": [
+"releases/v0.4.6/gerber/tomu-bom.csv"
+]
+},
+{
+"repo": "indoor-industry/Mercurio-RevB",
+"commit": "14104755bf8ef0fd68a80d553286eb96a16c86b4",
+"licence": "GPL-3.0",
+"paths": [
+"Module/pcbway_production/2026-05-13-02-50-36/LoRa-device.kicad_pcb_bom.csv"
+]
+},
+{
+"repo": "intergalaktik/firefly",
+"commit": "4e526d2cd730b164a36b96f79556782180866cae",
+"licence": "GPL-3.0",
+"paths": [
+"firefly_bom.csv"
+]
+},
+{
+"repo": "irwineffect/pic32devbrd",
+"commit": "31abaa724d4cc3dbf61abd3a019779a707a0a046",
+"licence": "GPL-3.0",
+"paths": [
+"docs/RevA/digikey_bom.csv",
+"docs/RevB/digikey_bom.csv"
+]
+},
+{
+"repo": "iryek-rpi/pico-encoder",
+"commit": "64ff03c7bc49d9a10345be3cee1c845e9a8f2747",
+"licence": "MIT",
+"paths": [
+"hw/parts/MP1584EN_Switching-Regulator/MP1584EN-DC-DC-Buck-Converter-Power-Module/bom.csv"
+]
+},
+{
+"repo": "ivanhawkes/maker",
+"commit": "6fcfcfe921a3f27229ec71aa55d1b8ef044c4fba",
+"licence": "MIT",
+"paths": [
+"keyboard/pcb/fab/left/left-bom.csv",
+"keyboard/pcb/fab/right/right-bom.csv"
+]
+},
+{
+"repo": "ivansigala/electraton-firmware",
+"commit": "52ee25c029e4a79345b736589adf912863aca561",
+"licence": "MIT",
+"paths": [
+"hardware/steering_wheel/fab/BOM_all_parts.csv"
+]
+},
+{
+"repo": "jadonk/beaglebone-black-wireless",
+"commit": "99533ffc244bae6a579e2064a43dfab9b6fb3c55",
+"licence": "CC-BY-4.0",
+"paths": [
+"BeagleBone_Black_Wireless_BOM.csv"
+]
+},
+{
+"repo": "jadonk/pocketbeagle",
+"commit": "1c03d90a30b4b489a617f094489d54b80aca75d0",
+"licence": "CC-BY-4.0",
+"paths": [
+"PocketBeagle_BOM.csv"
+]
+},
+{
+"repo": "james7x1/CPGR4233-PCB-Project",
+"commit": "fb40f5b984e8c50ba8efb3347f0344908715e6ac",
+"licence": "CERN-OHL-P-2.0",
+"paths": [
+"Fabrication/V4/BOM.csv"
+]
+},
+{
+"repo": "jamesoneill/the1darkj-aio-flightcontroller",
+"commit": "b627f33f0ca549ae2b2a9cef440258e8ed5db4bb",
+"licence": "MIT",
+"paths": [
+"integrated/revb0/13-ai-bom-addendum.csv"
+]
+},
+{
+"repo": "janhieber/WaterCtrl",
+"commit": "f661c8767f819490e170a2cd80f82716301cec65",
+"licence": "MIT",
+"paths": [
+"MainBoard/BOM.csv"
+]
+},
+{
+"repo": "jarpoole/iot-light-switch-v1",
+"commit": "59ab1d80d4b9b93e4742469316917b2bba9f1d36",
+"licence": "MIT",
+"paths": [
+"electrical/BOM.csv"
+]
+},
+{
+"repo": "jasonfrowe/Atari7800_C5G",
+"commit": "22217b69be4731615d781a84fedbe31f0df489c4",
+"licence": "GPL-3.0",
+"paths": [
+"docs/bom_mouser.csv"
+]
+},
+{
+"repo": "jc-SpaceXp/Spekky-Matrix",
+"commit": "8df39ab3260a91ef04a75f290c9b4e3d2e5c5ad6",
+"licence": "MIT",
+"paths": [
+"pcb/kicad/spekky_matrix_bom.csv"
+]
+},
+{
+"repo": "jdg511/567Terror",
+"commit": "4e8c76621f9b7abe18adadf7b2d6424706a2e22c",
+"licence": "MIT",
+"paths": [
+"hardware/fab/_stale_DO_NOT_UPLOAD/PCBWAY_SUBMISSION_2026-08-02_STALE/BOM_main_pcbway.csv"
+]
+},
+{
+"repo": "jduanen/Acoustic-Camera",
+"commit": "0447d1348276eabf1d242e60ea5a1693865777b1",
+"licence": "MIT",
+"paths": [
+"pcb/single_fpga/bom/front_end_bom.csv"
+]
+},
+{
+"repo": "jeff-voight/StupidDogFocuser",
+"commit": "513105c4fa782f946bc763a596096ae70b10f9bd",
+"licence": "GPL-3.0",
+"paths": [
+"hardware/StupidDogFocuserPCB/Bom_8154224.csv"
+]
+},
+{
+"repo": "jgillick/AVR-Libs",
+"commit": "3ad225ae5ddb2915975872e4ddf55d3668e84563",
+"licence": "MIT",
+"paths": [
+"Hardware/Atmega8Backpack/bom.csv",
+"Hardware/BreadReg/bom.csv"
+]
+},
+{
+"repo": "jgillick/spider-bot",
+"commit": "30623508bd9cc3976765e662a72103fa4dc94df4",
+"licence": "MIT",
+"paths": [
+"hardware/PCBs/LegBoard/BOM_JLCPCB.csv",
+"hardware/PCBs/PiHat/BOM_JLCPCB.csv"
+]
+},
+{
+"repo": "jholovacs/radioBerry",
+"commit": "da3a86c7514df198fc106e02f3dfc374791d73c8",
+"licence": "MIT",
+"paths": [
+"preamp-psu/bom/preamp-psu-bom-pcbway.csv",
+"preamp-psu/bom/preamp-psu-bom.csv"
+]
+},
+{
+"repo": "jmdaly/CO60",
+"commit": "9fa608737be44789c5f27ea2f8f1a3a85d90a499",
+"licence": "CC-BY-SA-4.0",
+"paths": [
+"co60_BOM_.csv"
+]
+},
+{
+"repo": "jmdaly/steamvan",
+"commit": "6cefbbec42a04da548d129befc16bd5366dc00ae",
+"licence": "CC-BY-SA-4.0",
+"paths": [
+"steamvan_BOM_.csv"
+]
+},
+{
+"repo": "joeycastillo/The-Open-Book",
+"commit": "6bb483f92e58f4b75d8fcfc72c7c8022f19fe40b",
+"licence": "CC-BY-SA-4.0",
+"paths": [
+"OSO-BOOK-C1/1-click-bom.csv"
+]
+},
+{
+"repo": "jpenalbae/r2con2k17-badge",
+"commit": "53eb275430afd309314c2a4f6b49d4b20dfa12e4",
+"licence": "GPL-3.0",
+"paths": [
+"hw/BOM.csv"
+]
+},
+{
+"repo": "jrseti/Dish",
+"commit": "cea3043db2d85393f926dfe5133d9f145a015c2d",
+"licence": "MIT",
+"paths": [
+"can-rs485-wx/kicad copy/bom/can-rs485-wx_bom_full.csv"
+]
+},
+{
+"repo": "jsphuebner/bms-hardware",
+"commit": "120a66c54ecf2ec69819bcec7aed396b3bc9e3d7",
+"licence": "GPL-3.0",
+"paths": [
+"BMS Slave Files/BatMeas5.3 Manufacturing Files/Assembly/BOM.csv"
+]
+},
+{
+"repo": "juliancoy/zynqPCB",
+"commit": "5cb7c703f831d22c567289728a168692498f59f9",
+"licence": "MIT",
+"paths": [
+"bom/bom_12092019.csv"
+]
+},
+{
+"repo": "justinlindh/digits",
+"commit": "f932c871e325d1701edf32dd2b3e1f165522fdf9",
+"licence": "AGPL-3.0",
+"paths": [
+"hardware/pcb/v1/BOM.csv"
+]
+},
+{
+"repo": "jzkmath/Arduino-MIDI-Solenoid-Drumkit",
+"commit": "7d831f8df47b28e5caad9bd0c9757fafabe2ac27",
+"licence": "GPL-3.0",
+"paths": [
+"KiCAD/Gerber and BOM/Drumkit_RevA_DigikeyBOM.csv"
+]
+},
+{
+"repo": "jzkmath/MIDI-Stepper-Synth-V2",
+"commit": "d172040cd8a03765f503c63947b113fed6ed01d1",
+"licence": "GPL-3.0",
+"paths": [
+"PCB/V2.4/Digikey_BOM.csv"
+]
+},
+{
+"repo": "kamenzh/neuronics-eeg",
+"commit": "7c1d968ec10c659bd94eee2714838cd70a09214d",
+"licence": "MIT",
+"paths": [
+"docs/reviews/independent-577aad8-2026-11-17/evidence/fresh-repository-results/bom-candidates.csv",
+"hardware-a0.8/bom/bom-a08-slot1-base.csv"
+]
+},
+{
+"repo": "kbx81/kbxIRBlaster",
+"commit": "4ba094c4e9860dd7389fa3154574e8014a81445e",
+"licence": "CC-BY-SA-4.0",
+"paths": [
+"v3/kbxIrBlaster_bom.csv",
+"v4/kbxIrBlaster_bom.csv"
+]
+},
+{
+"repo": "kebag-logic/pocketbeagle2_tsn_eth_cape",
+"commit": "bd14fd990f773df79f52b3f525cd09458f9daf91",
+"licence": "CERN-OHL-S-2.0",
+"paths": [
+"build/rev.B/assembly/pocketbeagle2_ethernet_cap_bom_full.csv"
+]
+},
+{
+"repo": "kemusiro/asamomijijp-code",
+"commit": "8a9a6b0ee26c256824361f8eb5cec06284b5af8a",
+"licence": "BSD-2-Clause",
+"paths": [
+"projects/ym2203-sound-module/hardware/p2/assembly/design-bom-1set.csv",
+"projects/ym2203-sound-module/hardware/p2/cad/base/bom.csv",
+"projects/ym2203-sound-module/hardware/p2/cad/module/bom.csv"
+]
+},
+{
+"repo": "kenhayward/Diariz",
+"commit": "1a8dbc5d5499847534fd58e33e1760a20478e85c",
+"licence": "AGPL-3.0",
+"paths": [
+"omi/hardware/consumer/bom/omi-bom.csv"
+]
+},
+{
+"repo": "kitspace-forks/CH330_Hardware_without_summary",
+"commit": "e3ea42955e378dba05cbb71341f4866654457468",
+"licence": "GPL-3.0",
+"paths": [
+"bom.csv"
+]
+},
+{
+"repo": "knack-tactical/GAL",
+"commit": "ad14e0b8e33b5f4a145f8baa95894880049abfad",
+"licence": "MIT",
+"paths": [
+"__Archive/v1/BOM.csv"
+]
+},
+{
+"repo": "krishna-swaroop/USB-PD-Trigger-Board",
+"commit": "b433a2e9e1e6096fadae999e9c39b416e43f047f",
+"licence": "MIT",
+"paths": [
+"Manufacturing-Outputs/BOM/USB-PD-Trigger-Board-BoM.csv"
+]
+},
+{
+"repo": "kunichiko/RetroCastX",
+"commit": "54e63ae8803270bae0c97d8b6ed65d242912cd6d",
+"licence": "Apache-2.0",
+"paths": [
+"hardware/adc-frontend/orders/v0.9.0/lcsc-bom.csv"
+]
+},
+{
+"repo": "lab11/permamote",
+"commit": "3c3451599dd303cd1e2469e5b9e36e1b4ca49fa6",
+"licence": "Apache-2.0",
+"paths": [
+"hardware/permamote/rev_c/permamote_bom.csv",
+"hardware/permamote/rev_d/permamote_bom.csv",
+"hardware/permamote_eval/rev_a/mote_bom.csv"
+]
+},
+{
+"repo": "lab11/signpost",
+"commit": "f8f9efe01185763a943f949eddcd1a2ed87dd32c",
+"licence": "Apache-2.0",
+"paths": [
+"modules/audio_spectrum/rev_e/macrofab_compliant/audio_spectrum_bom.csv",
+"modules/rf_spectrum/rev_b/macrofab_compliant/rf_spectrum_bom.csv",
+"modules/rf_spectrum/rev_b/rf_spectrum_bom.csv"
+]
+},
+{
+"repo": "lab11/socitrack",
+"commit": "3b7a9cd85abaaca4760a196637e7a84b1079f1f0",
+"licence": "Apache-2.0",
+"paths": [
+"hardware/legacy/tottag/rev_h/tottag_bom.csv",
+"hardware/legacy/tottag/rev_i/rev_i_v127-BOM.csv",
+"hardware/legacy/tritag/rev_c/tritag_bom.csv"
+]
+},
+{
+"repo": "laforestlabs/LLUPS",
+"commit": "acc90a9e65ab302568239549a786b9cde7c0abba",
+"licence": "GPL-3.0",
+"paths": [
+"BOM.csv"
+]
+},
+{
+"repo": "lakshya-asu/forest_surveillance_rover",
+"commit": "c65b0b631a55695fa95ff1c783423632a76db7f6",
+"licence": "MIT",
+"paths": [
+"docs/bom.csv"
+]
+},
+{
+"repo": "leocat3/open-plc",
+"commit": "fb76179b8675b6ff8c5ac88900420052669960e3",
+"licence": "MIT",
+"paths": [
+"1-Wire/bom.csv"
+]
+},
+{
+"repo": "levon-m/microloop",
+"commit": "9b4b6b57a80cca495cd8ce04313cc0af0a8135b8",
+"licence": "MIT",
+"paths": [
+"hardware/BOM.csv"
+]
+},
+{
+"repo": "lewisjared/OpenTorquay",
+"commit": "29d1dd2fcb5412a42403f57a1198a7748178005e",
+"licence": "MIT",
+"paths": [
+"hardware/rev-b2/BOM.csv"
+]
+},
+{
+"repo": "ljbudgie/openhear",
+"commit": "4cdc15fc0a2c20a93e31e206efdd9d8cfa7b9e83",
+"licence": "Apache-2.0",
+"paths": [
+"hardware/wristband/BOM.csv"
+]
+},
+{
+"repo": "loglow/TinyNES",
+"commit": "b2aac581b43872e1ddf00406c83b20b6d23cf14f",
+"licence": "CC-BY-SA-4.0",
+"paths": [
+"Controller Port/TinyNES_Controller_Port_BOM.csv"
+]
+},
+{
+"repo": "loneoceans/lume1-fw3x",
+"commit": "a5e242a272686a3a134d624669114d25a3b942d5",
+"licence": "GPL-3.0",
+"paths": [
+"physical/Rev B/BOM for lume1_fw3x.csv"
+]
+},
+{
+"repo": "lucask07/open_covg_daq_pcb",
+"commit": "0a50ae78568185af6dc7fae0ab4c7114ee85b64d",
+"licence": "GPL-3.0",
+"paths": [
+"docs/covg_daq_v2_BOM.csv"
+]
+},
+{
+"repo": "luthfai/meshthingy",
+"commit": "89c1a5138ed4d311f965b1d4ddddfe261980b2e9",
+"licence": "GPL-3.0",
+"paths": [
+"bom/meshthingy-bom.csv"
+]
+},
+{
+"repo": "mafe72/27c160-tl866-adapter",
+"commit": "69e890a3e1343cdfb6dcfa98ff267ea0cc7178f2",
+"licence": "GPL-3.0",
+"paths": [
+"bom/bom_smd.csv",
+"bom/bom_th.csv"
+]
+},
+{
+"repo": "makeristic/Feather_STM32WB55",
+"commit": "2044235176a85043b65ca1afd0d2bacbaf73df61",
+"licence": "MIT",
+"paths": [
+"Feather_STM32WB55-BOM.csv"
+]
+},
+{
+"repo": "makerspacelt/esp-flasher",
+"commit": "52fe0dfbcf426de3693fca843bb41c81badd7b4c",
+"licence": "CERN-OHL-S-2.0",
+"paths": [
+"gen/bom.csv",
+"gen/single/_bom.csv"
+]
+},
+{
+"repo": "manupawickramasinghe/stm32-solar-gsm-sensor",
+"commit": "44ee5d20f48600467a101c813a2b4178c91f92e2",
+"licence": "MIT",
+"paths": [
+"Hardware/solar-gsm-board/production/bom.csv"
+]
+},
+{
+"repo": "manvalan/DigiRadio",
+"commit": "552a7c58394c52d92ca6a51097553b9539b335c6",
+"licence": "CERN-OHL-S-2.0",
+"paths": [
+"Hardware/final/v2/v2.0/produzione/bom/output/digiradio-batch2-bom-economica-5-schede.csv"
+]
+},
+{
+"repo": "marceldale/nest-mini-v2-voice",
+"commit": "6277162772080be7187718ed21d1d774d8aefe62",
+"licence": "CERN-OHL-S-2.0",
+"paths": [
+"fertigung/BOM_PCBWay.csv"
+]
+},
+{
+"repo": "matthewSorensen/pewpew-laserboard",
+"commit": "c9928fbd0f91ff33619869a9e58cf443a09fc345",
+"licence": "CERN-OHL-S-2.0",
+"paths": [
+"design_files/LaserBoardRev5a-BOM.csv"
+]
+},
+{
+"repo": "mattsoft/X68K_EZ_Pico_PSU",
+"commit": "e6c6693001a720ec48357a1f0d0591c8b0490508",
+"licence": "GPL-3.0",
+"paths": [
+"BOM.csv"
+]
+},
+{
+"repo": "mattsoft/X68K_Pico_PSU_v2",
+"commit": "d1673a0a38fdcc44b4d6a48d3f1e52a865a100bf",
+"licence": "GPL-3.0",
+"paths": [
+"BOM.csv"
+]
+},
+{
+"repo": "mbustosorg/rhb-water-heater",
+"commit": "241c044e736b98812e2a004cf33997e3c51997d3",
+"licence": "GPL-3.0",
+"paths": [
+"kicad/bom.csv"
+]
+},
+{
+"repo": "mehrantsi/MSAP-2",
+"commit": "e2ba6a3b2bac0b37ef24488dcbbd819ef0460ab8",
+"licence": "MIT",
+"paths": [
+"Schematics/Production/MSAP-2-jlc-bom.csv",
+"Schematics/Production/manufacturing/MSAP-2-jlc-bom.csv"
+]
+},
+{
+"repo": "merlindorin/esp32-fan-controller",
+"commit": "5091ade6413bb1850411fbff62fa7826882718a9",
+"licence": "MIT",
+"paths": [
+"bom/bom.csv"
+]
+},
+{
+"repo": "metrox-eth/moss",
+"commit": "2b48772bd018a1709c77217997042800cd275456",
+"licence": "Apache-2.0",
+"paths": [
+"hardware/electronics/moss-core-v0.7/delivery/assembly/MOSS_CORE_V07_PROTOTYPE_BOM.csv",
+"hardware/electronics/moss-core-v0.7/evidence/assembly_review/BOM_CLASSIFIED_REVIEW.csv",
+"hardware/electronics/moss-core-v1d/BOM_WORKING_NOT_FOR_ORDER.csv"
+]
+},
+{
+"repo": "mgwalkerjr95/logic-boole-16",
+"commit": "a1fc79b170237d13c41d6b19ef0239f46b548336",
+"licence": "CERN-OHL-S-2.0",
+"paths": [
+"boards/v1.0.0/hardware/bom.csv",
+"boards/v1.0.1/hardware/bom.csv"
+]
+},
+{
+"repo": "mheinri/OpenSourceRIS",
+"commit": "7982a576a5edd389edfd81ece9a1f6675c7c545e",
+"licence": "MIT",
+"paths": [
+"Hardware/BOM RF PCB.csv"
+]
+},
+{
+"repo": "mi3nts/PCBMints2025",
+"commit": "8ce8a3bd3848e92231da8e85c1885eb46c051828",
+"licence": "MIT",
+"paths": [
+"kiCad/dreamV2_0/nextpcb/production_files/BOM-dreamV1_0.csv",
+"kiCad/dreamV3_orangepi/nextpcb/production_files/BOM-Dream_V3.csv"
+]
+},
+{
+"repo": "mikelawrence/ATV-Control",
+"commit": "f6e45fd498b469a7c3a56ecb26efc181e7ebb7a0",
+"licence": "MIT",
+"paths": [
+"ATV-Control-BOM.csv"
+]
+},
+{
+"repo": "mikelawrence/esphome-indoor-multi-sensor-hardware",
+"commit": "243d313abb0f47a7e564dfbe05cc77ee934c1392",
+"licence": "CERN-OHL-P-2.0",
+"paths": [
+"pcb/ESPHome-Indoor-Muiti-Sensor-BOM.csv"
+]
+},
+{
+"repo": "milar111/Ductus",
+"commit": "47efe98c0c33cf5840c9ea4b4e1d5ed9da7e1e74",
+"licence": "MIT",
+"paths": [
+"hardware/pcb/production/VBSM_pcb.kicad_pcb_bom.csv"
+]
+},
+{
+"repo": "mimok/yast-hw",
+"commit": "c49dd901f339001203ef67d8d81aad4f18762f20",
+"licence": "CC-BY-4.0",
+"paths": [
+"docs/BOM.csv"
+]
+},
+{
+"repo": "misaka19465/gs-232b-open",
+"commit": "9e59cb6e8a109acf99c2bc6ad1f862e5c94a0c54",
+"licence": "GPL-3.0",
+"paths": [
+"docs/BOM.csv"
+]
+},
+{
+"repo": "mklanac/MKboard",
+"commit": "37b2547b866c186314403edc5b3f5e407ce9a3d7",
+"licence": "MIT",
+"paths": [
+"MKboard BOM/MKboard_BOM.csv"
+]
+},
+{
+"repo": "mlab-modules/ACOMP01",
+"commit": "8c36d7a5199591534bbc3c9ea26b21559af35c75",
+"licence": "GPL-3.0",
+"paths": [
+"hw/cam_profi/assembly/ACOMP01-bom.csv",
+"hw/cam_profi/assembly/ACOMP01-bom_nogroup.csv"
+]
+},
+{
+"repo": "mlab-modules/BATDATUNIT01",
+"commit": "28e6b25f1db0ad54fe10bc592267599cd20bc116",
+"licence": "GPL-3.0",
+"paths": [
+"hw/cam_profi/assembly/BATDATUNIT01-bom.csv"
+]
+},
+{
+"repo": "mlab-modules/FRAM01",
+"commit": "b0cdb1c0cd5d58de15cb796cd0ccb9c69895c57e",
+"licence": "GPL-3.0",
+"paths": [
+"hw/cam_profi/assembly/FRAM01-bom.csv",
+"hw/cam_profi/assembly/FRAM01-bom_nogroup.csv"
+]
+},
+{
+"repo": "mlab-modules/LION1CELL02",
+"commit": "acafc02ddfe0f111730ceacef700dd3b212146ea",
+"licence": "GPL-3.0",
+"paths": [
+"hw/cam_profi/assembly/LION1CELL02-bom.csv"
+]
+},
+{
+"repo": "mlab-modules/LION2CELL02",
+"commit": "120892ea2abc6267107c93906babf07e167cc145",
+"licence": "GPL-3.0",
+"paths": [
+"hw/cam_profi/assembly/LION2CELL02-bom.csv",
+"hw/cam_profi/assembly/LION2CELL02-bom_nogroup.csv"
+]
+},
+{
+"repo": "mlab-modules/OLED01",
+"commit": "93604cc9ee50fb2c9369cd4d9435ceeb1292d1dd",
+"licence": "GPL-3.0",
+"paths": [
+"hw/cam_profi/assembly/OLED01-bom.csv",
+"hw/cam_profi/assembly/OLED01-bom_nogroup.csv"
+]
+},
+{
+"repo": "mlab-modules/STEPBUBODC01",
+"commit": "baf771a5ab7e2e9503a2f9a14de38faaf1b85f22",
+"licence": "GPL-3.0",
+"paths": [
+"hw/cam_profi/assembly/STEPBUBODC01-bom.csv",
+"hw/cam_profi/assembly/STEPBUBODC01-bom_nogroup.csv"
+]
+},
+{
+"repo": "mmmprod/circuit-pwm-attiny85",
+"commit": "66a101157b07cb9a90abbbc19a22cdee27fd4bda",
+"licence": "MIT",
+"paths": [
+"hardware/bom/BOM_V1_5.csv"
+]
+},
+{
+"repo": "mofosyne/roTec_pcb",
+"commit": "0d373b8390af677b81c680e849328312b636ba4d",
+"licence": "CERN-OHL-P-2.0",
+"paths": [
+"Circuit/documentation/roTec_bom.csv"
+]
+},
+{
+"repo": "mpvano/radiohat",
+"commit": "2e73c4c17138eeb658d51b15172aa438c8ea9bc1",
+"licence": "MIT",
+"paths": [
+"FAB/BOM1_0.csv"
+]
+},
+{
+"repo": "mpvano/radiohat2",
+"commit": "ffa37eb81a20bacd1d20512ba80b9d6378dd136d",
+"licence": "MIT",
+"paths": [
+"FAB/radiohat1/BOM1_0.csv"
+]
+},
+{
+"repo": "mrcha033/hw-codesign",
+"commit": "31f95b3a461d911cb6ba31bf4848df04393bf6c5",
+"licence": "Apache-2.0",
+"paths": [
+"projects/bench_sensor_logger_usb_5eab0a5d/electronics/generated/bom.csv",
+"projects/golden_rp2040_usb_hid/history/iterations/0004/electronics/generated/bom.csv",
+"projects/sensor_data_logger/history/iterations/0007/electronics/generated/bom.csv"
+]
+},
+{
+"repo": "muonTelescope/muon3",
+"commit": "696b075e58437132994a5f7db2715960851e78c0",
+"licence": "CERN-OHL-S-2.0",
+"paths": [
+"reference_documentation/review_and_requirements/rev_a_jlcpcb_bom_audit.csv"
+]
+},
+{
+"repo": "mzks/balsun",
+"commit": "60479335e8d4802802868d7dc447b0df56737101",
+"licence": "CC-BY-SA-4.0",
+"paths": [
+"hardware/info/BOM_grouped.csv"
+]
+},
+{
+"repo": "nepeat/nepeat",
+"commit": "0d912a2bf5bd93bf090045b8f4aa35e9635db5c2",
+"licence": "MIT",
+"paths": [
+"aislop/thunderwire-card/bom/thunderwire-bom.csv"
+]
+},
+{
+"repo": "netik/dc25_spqr_badge",
+"commit": "f91c9c92deeb12a77ce5d121a572d5a031f1d8f1",
+"licence": "Apache-2.0",
+"paths": [
+"fabrication-rev1/bom.csv"
+]
+},
+{
+"repo": "netik/dc27_badge",
+"commit": "4bba0e58a304671b48755b99113b3d489259760a",
+"licence": "Apache-2.0",
+"paths": [
+"hardware/dc27_badge_kicad/BOM/proto_v1/bom.csv",
+"hardware/dc27_badge_kicad/BOM/proto_v2/bom.csv"
+]
+},
+{
+"repo": "ngentil/RATWIRE",
+"commit": "2c76ea35e37df4e442ec729dace6a896a27bacdb",
+"licence": "AGPL-3.0",
+"paths": [
+"hardware/rx2/pcbway/RX2-BOM-PCBWay.csv"
+]
+},
+{
+"repo": "nmb735/CiTE-Low-Pass-Filter",
+"commit": "ed85affc9d1eff6038d99ef34fcd9f3a90e7e357",
+"licence": "MIT",
+"paths": [
+"EAGLE-Project/BOM.csv"
+]
+},
+{
+"repo": "ntindle/stator-winder",
+"commit": "9ccada00284a4c624a4f2ddffb23ef5a6503c980",
+"licence": "MIT",
+"paths": [
+"bom.csv"
+]
+},
+{
+"repo": "nvasquezc/urban-environmental-station",
+"commit": "5b0f6ce8e866ee030c00f8b48d414dc538d6caae",
+"licence": "Apache-2.0",
+"paths": [
+"hardware/mini-ups/salida/bom.csv"
+]
+},
+{
+"repo": "nvladimus/daoSPIM",
+"commit": "d66b70cd56216df1a482d3a1e0f53944f3a581a6",
+"licence": "GPL-3.0",
+"paths": [
+"wiki/arm_switcher/PCB_KiCAD/detailed_bom.csv"
+]
+},
+{
+"repo": "nzmnq/TechBIT",
+"commit": "1eb5942779c3362a9261421767298c2fff973d7d",
+"licence": "GPL-3.0",
+"paths": [
+"hardware/v2/kicad/main_module_v2/output/main_module_v2_bom.csv"
+]
+},
+{
+"repo": "o16s/anisca-bird",
+"commit": "bac2f261c2baea5112bbc8a579f502da00295f48",
+"licence": "GPL-2.0",
+"paths": [
+"nestbox-electronics-master/Nestbox_v3_1/bom/NB2-MAIN-V3-1_BOM.csv"
+]
+},
+{
+"repo": "o7-machinehum/Blackpants",
+"commit": "fc0f02378c2d4700e4d8f286121fca2892691f73",
+"licence": "MIT",
+"paths": [
+"ee/integrated/assembly/jlcpcb/1r-bench/jlc-bom.csv",
+"ee/integrated/assembly/jlcpcb/2r/jlc-bom.csv",
+"ee/integrated/out/R1.1/fab/bom.csv"
+]
+},
+{
+"repo": "offgridevices/offgrid-hardware",
+"commit": "d650f66e84930cc8523826ad8cd3034a7abbdf74",
+"licence": "CERN-OHL-S-2.0",
+"paths": [
+"products/layercam/layercam/main/production/layercam-main-bom-pcbway.csv"
+]
+},
+{
+"repo": "ogg1e/sd2iec-12a",
+"commit": "c252f05919c77e6e57e699b9a277959667ac3f96",
+"licence": "Apache-2.0",
+"paths": [
+"sd2iec-bom.csv"
+]
+},
+{
+"repo": "olehzdubna/LeCroy-Adapter",
+"commit": "5ef3d8ffad96114afda33d2b34fcb4bafcec9030",
+"licence": "MIT",
+"paths": [
+"hw/lc584gpmc_revC/bom_lcsc.csv",
+"hw/lc584gpmc_revD/bom_lcsc.csv"
+]
+},
+{
+"repo": "omartronics/OmArm-One",
+"commit": "a8e6b2c0f58929534c389181aa8fc3b23d712b0e",
+"licence": "MIT",
+"paths": [
+"electronics/bom.csv"
+]
+},
+{
+"repo": "open-flight/open-fp",
+"commit": "9da7a8939fbe0ccbcd87800850dc317bd6691675",
+"licence": "AGPL-3.0",
+"paths": [
+"hardware/pcb/adc-board/assembly/adc-board-bom.csv"
+]
+},
+{
+"repo": "opentac/opentac",
+"commit": "19459bd15d2fba60bbb7c65d4b4847f790d00e3b",
+"licence": "MIT",
+"paths": [
+"hardware/readout_30pin/top/bom.csv",
+"hardware/readout_60pin/bom.csv"
+]
+},
+{
+"repo": "openvalence/Hardware",
+"commit": "3978ab757e2db740b3a9cca32f8d37e757230919",
+"licence": "CERN-OHL-S-2.0",
+"paths": [
+"flagship/bom_parts.csv"
+]
+},
+{
+"repo": "oresat/oresat-gps-hardware",
+"commit": "83b3ee21bde482f4e08fe5f95b72553dfa3021bf",
+"licence": "CERN-OHL-S-2.0",
+"paths": [
+"GPS-USB_Front_End_Board/kicad_board_design/boms_away.csv",
+"GPS-USB_Front_End_Board/kicad_board_design/gps_usb_v3_bom.csv"
+]
+},
+{
+"repo": "origin89hq/hardware",
+"commit": "a93a83383a2091ae7f518bed62e0614758fb1d50",
+"licence": "CERN-OHL-W-2.0",
+"paths": [
+"boards/generator-b/build/2026-09-09/bom.csv"
+]
+},
+{
+"repo": "oskarengdahl/boost-highpower",
+"commit": "4f1c17a49332f71fcf5f21efb38c189fee0aba3f",
+"licence": "MIT",
+"paths": [
+"hardware/pcb/BOM.csv"
+]
+},
+{
+"repo": "osrf/ovc",
+"commit": "88c1077f226477ac807aa9ecdf3ab58a07da1fb8",
+"licence": "Apache-2.0",
+"paths": [
+"ovc4/hardware/carrier/fab/bom.csv",
+"ovc5/hardware/carrier/fab/BOM.csv"
+]
+},
+{
+"repo": "oxda/usb-cereal",
+"commit": "7023a901696f387a93e038ec02a35ef138592ae2",
+"licence": "Apache-2.0",
+"paths": [
+"ecad/cp2102n/usb_cereal_cp_octobom_20230215.csv",
+"ecad/ft232rnq/usb_cereal_ftn_octobom_20230215.csv"
+]
+},
+{
+"repo": "palmerr23/AudioToy",
+"commit": "f89a86cbd75816ff7371015a2f1dfe9a4db60b79",
+"licence": "MIT",
+"paths": [
+"Main/Main Rev E.csv"
+]
+},
+{
+"repo": "pardeike/ClearPA",
+"commit": "6f877a21e4b7724bb34a041f36a7b239b11d0cc5",
+"licence": "MIT",
+"paths": [
+"hardware/BOM.csv"
+]
+},
+{
+"repo": "paria-samimi/dream-machine-eeg",
+"commit": "d184e620933471c611d2dfaa85f1363c13271f76",
+"licence": "GPL-3.0",
+"paths": [
+"Board Design/IMPORTED_BOM_EEG_v3_16.csv"
+]
+},
+{
+"repo": "partypancake8/4square_production",
+"commit": "7c91efaa8b203272e00b2b608c0db62b74e800b4",
+"licence": "MIT",
+"paths": [
+"hardware/kit-bom.csv",
+"hardware/pipeline/order-revP/kit/lcsc-kit-bom.csv"
+]
+},
+{
+"repo": "patodelao/elo301_shieldtuner",
+"commit": "e29a25776af5af93f8bcad87a631652064b8a11a",
+"licence": "MIT",
+"paths": [
+"hardware/bom/bom.csv"
+]
+},
+{
+"repo": "peterk268/Pico-Pal",
+"commit": "5e56330917e3a15c5eec8dd8354882b573dff16a",
+"licence": "GPL-3.0",
+"paths": [
+"hardware/pico-pal-bom.csv"
+]
+},
+{
+"repo": "petit-miner/Blueberry-PI",
+"commit": "8e5f529aa944d0ec7fb9a602106b28ec3f422d60",
+"licence": "BSD-3-Clause",
+"paths": [
+"Hardware/4-Layer-Version/Blueberry Pi BOM.csv"
+]
+},
+{
+"repo": "phpbbireland/echo",
+"commit": "cfb9cea9ceb2d608346d4d1baf4609180f1cfefc",
+"licence": "GPL-3.0",
+"paths": [
+"Module34C/pcbway_production/2025-02-20-02-04-04/RP2024_Module34.kicad_pcb_bom.csv"
+]
+},
+{
+"repo": "physical-computation/Warp-hardware",
+"commit": "e7f735f710eb2674f41b1bd9cf6926693e1c50d8",
+"licence": "BSD-3-Clause",
+"paths": [
+"revC/bom/BOM_E1174766-B.csv"
+]
+},
+{
+"repo": "plocher/SPCoast-inventory",
+"commit": "cc78b65c9d3cf133ee8c74e784cb16e653a66375",
+"licence": "MIT",
+"paths": [
+"SPCoast-INVENTORY.csv"
+]
+},
+{
+"repo": "pms67/BananaSchplit-MiniUSBC",
+"commit": "1b68e557a1525ff648fe1bcb332e475649d9a75f",
+"licence": "MIT",
+"paths": [
+"altium/BananaSchplit-Mini-USBCPD-BOM.csv"
+]
+},
+{
+"repo": "pointcheck/IM100_Override",
+"commit": "8ba52d2e62717d13007d9709584a7c292b64d259",
+"licence": "MIT",
+"paths": [
+"Hardware/IM100_Override_bom.csv"
+]
+},
+{
+"repo": "polpo/imagescribbler",
+"commit": "0e74c6d72f84ec61948b3869940f3c30ab27aecb",
+"licence": "CC0-1.0",
+"paths": [
+"bom.csv"
+]
+},
+{
+"repo": "ponoor/STEP400",
+"commit": "2775452b5294dc224b91ede3f910c4a9ae1958cc",
+"licence": "MIT",
+"paths": [
+"hardware/brakeBoard_BOM.csv",
+"hardware/step400_r1.0.0_BOM.csv",
+"hardware/step400_r1.0.1_BOM.csv"
+]
+},
+{
+"repo": "ponoor/STEP800",
+"commit": "d4d153fc5ed23fb8ee475e1cd00b30156017d935",
+"licence": "MIT",
+"paths": [
+"hardware/STEP800_r1.0.0_BOM.csv"
+]
+},
+{
+"repo": "powerfeather/powerups",
+"commit": "72982ef8ce8887e9f76b49a352c4fdf6f41283aa",
+"licence": "CC-BY-SA-4.0",
+"paths": [
+"output/bom.csv"
+]
+},
+{
+"repo": "prajwal1121/Portable-Synth",
+"commit": "528e7039d9777cd9b6bcdcc54e6161548eddcb11",
+"licence": "GPL-3.0",
+"paths": [
+"Version 1/Hardware/V1 BOM.csv"
+]
+},
+{
+"repo": "priyanshusharan-cmd/skillnexis-coursework",
+"commit": "be78b065a6c58e62be7dcc1e07a36090e2c700e4",
+"licence": "MIT",
+"paths": [
+"iot-c-embedded/week-4/hardware/BOM.csv"
+]
+},
+{
+"repo": "psas/tsar-software",
+"commit": "0f487a59f8654691b2c977843d3b7d0798585643",
+"licence": "GPL-3.0",
+"paths": [
+"old-src/TSAR_ADC/kicad_board_design/TSAR_ADC_Board_BOM.csv",
+"old-src/TSAR_ADC/kicad_board_design/thermocouple.csv"
+]
+},
+{
+"repo": "psobot/musicboy",
+"commit": "1e519a5575c34e877ff07fff4381bf3609988033",
+"licence": "MIT",
+"paths": [
+"hardware/bom.csv"
+]
+},
+{
+"repo": "psu-meteo/SuperDARN_Transmitter",
+"commit": "9f84401ca4723f55f4b7568e4d191f6ffcef3c09",
+"licence": "MIT",
+"paths": [
+"agc/digikey_bom.csv"
+]
+},
+{
+"repo": "psykokwak-com/TexTime",
+"commit": "5f4ce34eb529ee8ceb9e4849c20cd46fbe09e2b9",
+"licence": "CC0-1.0",
+"paths": [
+"hardware/electronics/pcb-multi-ledstripe/bom.csv"
+]
+},
+{
+"repo": "pyjamacafe/LSD",
+"commit": "bf9497049ce27788206892235dcac34bc72d9d7a",
+"licence": "MIT",
+"paths": [
+"fab/lioncircuits/LSD-BOM.csv"
+]
+},
+{
+"repo": "qbancoffee/coco2_64k_sram",
+"commit": "6343d5cbec25f21dc7b1db112cb699eb4d08efa5",
+"licence": "GPL-3.0",
+"paths": [
+"bom/bom.csv"
+]
+},
+{
+"repo": "qbancoffee/coco_daiquiri",
+"commit": "73a2b3e63add29f0531beb47ff89510fc981b888",
+"licence": "GPL-3.0",
+"paths": [
+"color_computer_dac_1.1.0_BOM.csv"
+]
+},
+{
+"repo": "r4ptor/headphone-DAC-with-amp",
+"commit": "0b5b16981aae317706f258ba83afb71738df7c16",
+"licence": "GPL-3.0",
+"paths": [
+"BOM.csv"
+]
+},
+{
+"repo": "rafaelchitan/TSC-Project",
+"commit": "3b19542934a611f9bacbc708bba9b40ee72f9468",
+"licence": "GPL-3.0",
+"paths": [
+"Manufacturing/BOM.csv"
+]
+},
+{
+"repo": "rares9301/Proiect-TSC",
+"commit": "ad72e14e9607be2b9dfceed7a366bbc0ea41d15b",
+"licence": "GPL-3.0",
+"paths": [
+"BOM.csv"
+]
+},
+{
+"repo": "rb-jones/EEE3088F_HAT",
+"commit": "7a329f041e4a61b5760b33050f9e0bd065cec555",
+"licence": "CC-BY-4.0",
+"paths": [
+"Docs/BOMs/Group_7_BOM_v1_0_0.csv"
+]
+},
+{
+"repo": "rbroich/modair",
+"commit": "d1b8abdae54bf87aca975da74885fdfdacb7dc6f",
+"licence": "GPL-3.0",
+"paths": [
+"modules/display_parallel/hardware/cadsoft_eagle/bom.csv",
+"modules/engine_rotax/hardware/cadsoft_eagle/bom.csv"
+]
+},
+{
+"repo": "reicek/aquarium-tec",
+"commit": "4ce7c0db5562c51a6f58b89fac6ed193bbf25c26",
+"licence": "MIT",
+"paths": [
+"agent/system_bom.csv"
+]
+},
+{
+"repo": "rigplane/rig-iq",
+"commit": "4e246cafcb9eb3651f991681ad71214b99edf6e4",
+"licence": "CERN-OHL-S-2.0",
+"paths": [
+"kicad/rig-iq-rev07/output/bom-D4.csv"
+]
+},
+{
+"repo": "ripaaf/ups-orangepizero3w",
+"commit": "3fe565bfaa71233a50d58e4ba0dcf0e80a9b0680",
+"licence": "MIT",
+"paths": [
+"RevB/build/bom.csv"
+]
+},
+{
+"repo": "rmackay9/JapanDrones-OpenHardwareDesigns",
+"commit": "b468e2efc800c8aa66379a53f82f6f862a003bb8",
+"licence": "CERN-OHL-S-2.0",
+"paths": [
+"leds/rect/fab/bom.csv",
+"leds/round/fab/bom.csv"
+]
+},
+{
+"repo": "robdobsn/BusRaider",
+"commit": "ce6e473ad0e6be1fd6d329aaaa4314d56ad1a902",
+"licence": "MIT",
+"paths": [
+"PCB/V2-01/BusRaider V2.01 BOM.csv",
+"PCB/V2-2/BusRaider V2.2 BOM.csv"
+]
+},
+{
+"repo": "robdobsn/LinearPagedRAMROM1MB",
+"commit": "cb6b1766dd081b5c723651ff670642ff5a6c5906",
+"licence": "MIT",
+"paths": [
+"PCB/V3-0/BOM_1M Linear Paged RAM ROM V3.0.csv"
+]
+},
+{
+"repo": "rosetta-home/RFM69-USB-Gateway",
+"commit": "ab9de29830f39f2f6537bc25d8555118c90aec2f",
+"licence": "Apache-2.0",
+"paths": [
+"v0.93/v0.93_seeed_BOM.csv"
+]
+},
+{
+"repo": "rosetta-home/Touchstone",
+"commit": "432a2a78cac20a8932a9e8e0a4f2ec5329bd8513",
+"licence": "Apache-2.0",
+"paths": [
+"hardware/BOMs/Touchstone_BOM_SMD_seeed.csv"
+]
+},
+{
+"repo": "rrruark/10BASE-T1L",
+"commit": "f00f92b742e7160f8d7cc4e14e59cc238d218999",
+"licence": "MIT",
+"paths": [
+"rev3/10BASE-T1L_3bbom.csv"
+]
+},
+{
+"repo": "rschlaikjer/hx4k-pmod",
+"commit": "e7925b8133b824665f337c00e402a893ff171a28",
+"licence": "MIT",
+"paths": [
+"hardware/digikey_bom.csv"
+]
+},
+{
+"repo": "rubund/debian-ubertooth",
+"commit": "31d1cd4f03a154a587a2e5a2f1369cda4c93a5db",
+"licence": "GPL-2.0",
+"paths": [
+"hardware/ubertooth-zero/ubertooth-zero-bom.csv"
+]
+},
+{
+"repo": "ruskicoder/treklink",
+"commit": "19265047d1b30485baefdca53461613484bb329d",
+"licence": "GPL-3.0",
+"paths": [
+".kiro/docs/artifacts/TrekLink_v2.0_Thegioiic_BOM.csv"
+]
+},
+{
+"repo": "russhughes/turtleplotbot3",
+"commit": "f4a9a3b4ccd6f1d33c00da21295b6e7d8edcc547",
+"licence": "MIT",
+"paths": [
+"jlcpcb/bom_esp32-drawbot3_3.csv"
+]
+},
+{
+"repo": "s8/octopart-cpl-gallery",
+"commit": "0097733a7b646c637d4aac254dfcd6e9887811fd",
+"licence": "MIT",
+"paths": [
+"data/boms/csv/OPL list20141222.csv"
+]
+},
+{
+"repo": "sarus3749/esphome-simple-guirlande",
+"commit": "d086bea970d592208a0bdea93622f10bbed50286",
+"licence": "MIT",
+"paths": [
+"bom/bom-wledger.csv"
+]
+},
+{
+"repo": "saul-escobedo/Electronics_Inventory",
+"commit": "89032d1974f8c074244e500392ba8a13ccd0d95a",
+"licence": "GPL-3.0",
+"paths": [
+"scripts/filldb/IntegratedCircuits.csv"
+]
+},
+{
+"repo": "schiantaberetti/ubertooth-mirror",
+"commit": "c459a4eeb2346d9840d110f39caebaefcbd9f188",
+"licence": "GPL-2.0",
+"paths": [
+"hardware/ubertooth-zero/ubertooth-zero-bom.csv"
+]
+},
+{
+"repo": "second-string/light-valves",
+"commit": "88980dd6656b7f6df40ea8bf87a51aada7c9cf44",
+"licence": "MIT",
+"paths": [
+"doc/node-doc/light_valve_node_rev_1_3_generated_bom.csv"
+]
+},
+{
+"repo": "sensors-inl/Nervous-ECG",
+"commit": "62d8a834a45dd77a974dc6774119e49a20dde856",
+"licence": "MIT",
+"paths": [
+"hardware/Export/Assembly/nervous-ecg-kicad-bom.csv"
+]
+},
+{
+"repo": "sergei/sci2000",
+"commit": "9fca6ba472f7f897eb0f9da392517f6e45e87cb4",
+"licence": "Apache-2.0",
+"paths": [
+"imu2nmea/doc/bom.csv",
+"mhu2nmea/doc/bom.csv"
+]
+},
+{
+"repo": "seteiro/nova-ax16-20l-pcb",
+"commit": "9c600805ab661cfdea8bc20a83830a9289902f9b",
+"licence": "CERN-OHL-S-2.0",
+"paths": [
+"bom/bom_global_mpn.csv",
+"bom/bom_jlcpcb_rev06.csv"
+]
+},
+{
+"repo": "shanteacontrols/OpenDeck",
+"commit": "31e47df697c74f3f479e106be44d493c2700487b",
+"licence": "Apache-2.0",
+"paths": [
+"sch/opendeck/v2.0.1/OpenDeck-r2.0.1-BOM.csv"
+]
+},
+{
+"repo": "shawnchivers/genthang",
+"commit": "35db9e49509908463dd5488f63212fb08cb307c4",
+"licence": "GPL-3.0",
+"paths": [
+"hardware/dual-db9-lineout-pcb/BOM.csv",
+"hardware/dual-db9-opt-pcb/BOM.csv"
+]
+},
+{
+"repo": "shitmos/shitmos",
+"commit": "de0067d4871070dc8fa768a3d8c252d846cd49fb",
+"licence": "MIT",
+"paths": [
+"side_quests/reggie_radio_wl/tier3_6.csv"
+]
+},
+{
+"repo": "silvervest/TL866-27Cxxx-adapter",
+"commit": "287ae1307d4325520da1d4429910d55cf0868aed",
+"licence": "GPL-3.0",
+"paths": [
+"bom/bom_smd.csv",
+"bom/bom_th.csv"
+]
+},
+{
+"repo": "simplee-labs/memrii",
+"commit": "a57ae266ef89c84e6efbcd738b87aff4efe5b228",
+"licence": "MIT",
+"paths": [
+"omi/hardware/consumer/bom/omi-bom.csv"
+]
+},
+{
+"repo": "sixvolts/TinyTrek",
+"commit": "428bb3fd4aecf200c12fc7b120a684a87c49b29c",
+"licence": "MIT",
+"paths": [
+"hardware/BillOfMaterials/BOM-MotorControlBoard.csv",
+"hardware/BillOfMaterials/BOM-UltrasonicSensorBoard.csv"
+]
+},
+{
+"repo": "sohank-124/Project_Auris",
+"commit": "7b0cec0abd4c313a6d36e2392de1fd5575f2c670",
+"licence": "MIT",
+"paths": [
+"hardware/bom/bom.csv"
+]
+},
+{
+"repo": "sony/SIoT-TrailCamera",
+"commit": "55697833a0417ef33f25786ad3420102d363124a",
+"licence": "BSD-3-Clause",
+"paths": [
+"hardware/ZOHCAM_v081_BOM.csv"
+]
+},
+{
+"repo": "sopan-sarkar/BLE_Disassociation_Attack",
+"commit": "96b367deb7f1763f487aad8f7b8204c14f4e55d0",
+"licence": "GPL-2.0",
+"paths": [
+"ubertooth-2018-12-R1/hardware/ubertooth-zero/ubertooth-zero-bom.csv"
+]
+},
+{
+"repo": "sourya-sen/N8IR-AV",
+"commit": "c84305d7235fff244c03ef7098f50b8c43f8fc4b",
+"licence": "GPL-3.0",
+"paths": [
+"Schematics/N8IR_BOM_20240926.csv"
+]
+},
+{
+"repo": "sparkletron/mil_time_clock",
+"commit": "984110c52be687b373558395fa9517e0278fac67",
+"licence": "MIT",
+"paths": [
+"docs/Mil_Time_Clock_BOM.csv",
+"schematic/Mil_Time_Clock_BOM.csv"
+]
+},
+{
+"repo": "spikonado/URC",
+"commit": "fc77b6009dca4c2acfc63a5f326771dcacc88582",
+"licence": "CERN-OHL-W-2.0",
+"paths": [
+"BOM.csv"
+]
+},
+{
+"repo": "sqtactical/PM-nRF54L15",
+"commit": "263fc8d143e2feb2592f8668a09c5124900e4a24",
+"licence": "CERN-OHL-S-2.0",
+"paths": [
+"rev-E/E-ECO/fabricacion/BOM.csv",
+"rev-F/F-NC/fabricacion/BOM.csv",
+"rev-G/G/fabricacion/BOM.csv"
+]
+},
+{
+"repo": "squeedee/daisy-studio",
+"commit": "f82d0c2da8dc22b52e74b21b06030332502b3dc2",
+"licence": "MIT",
+"paths": [
+"main-board/bom.csv"
+]
+},
+{
+"repo": "srg74/WLED-wemos-shield",
+"commit": "d51aa95ec843fbd1cc7c143709356d8145b58701",
+"licence": "MIT",
+"paths": [
+"resources/BOM/BOM_Digi-key_v2.1.csv"
+]
+},
+{
+"repo": "stefanskotte/webadf",
+"commit": "08bc9941fb76833ea74906692252e7dfad271102",
+"licence": "MIT",
+"paths": [
+"wifi-floppy/hardware/rev-e/BOM.csv",
+"wifi-rom/hardware/main-board/BOM.csv",
+"wifi-rom/hardware/wifi-module/BOM.csv"
+]
+},
+{
+"repo": "stem-piano/orders",
+"commit": "77cdf43246e4e301f67388c95206394b66abbb7f",
+"licence": "GPL-3.0",
+"paths": [
+"PCBWay-nosensors-2024/IPS/ips20_BOM_pre-approved_will_not_be_ordered_as_is.csv",
+"PCBWay-nosensors-2024/IPS/ips20_BOM_submitted.csv"
+]
+},
+{
+"repo": "stevenbennett/Open-Task-Light",
+"commit": "51d31b9211d8d550524fc3a7d8b4b342cdf91457",
+"licence": "MIT",
+"paths": [
+"Open Task Light/Electronics/Control Board/Assembly/control-board-bom.csv",
+"Open Task Light/Electronics/Power Track/Assembly/power-track-bom.csv"
+]
+},
+{
+"repo": "straizys/elliptical-excision-force-model",
+"commit": "639cc92363f346cb80a80d8616b3646cf9e22fc5",
+"licence": "MIT",
+"paths": [
+"scalpel/hardware/pcb-bom.csv"
+]
+},
+{
+"repo": "stuartpittaway/diyBMS",
+"commit": "fbb3a6768bcf161922cc269b395a237fadc689d8",
+"licence": "GPL-3.0",
+"paths": [
+"BMS-Cell-Module-Circuit/BMS_Cell_Module_BOM_DigiKey.csv"
+]
+},
+{
+"repo": "sunsided/suzuki-sds-obdii-gateway",
+"commit": "42b32924fa00585c765c7187f97cf9c074fe1373",
+"licence": "EUPL-1.2",
+"paths": [
+"hardware/BOM.csv"
+]
+},
+{
+"repo": "t0mer/Zat",
+"commit": "593d5ec485ff736eac10b1c246831fdc3a82b7a3",
+"licence": "Apache-2.0",
+"paths": [
+"hardware/receiver/bom.csv",
+"hardware/transmitter/bom.csv"
+]
+},
+{
+"repo": "tag-designs/hardware",
+"commit": "7620cb46e3b24ab2585311400e3216408bac093b",
+"licence": "CERN-OHL-P-2.0",
+"paths": [
+"BoardDesigns/Tags/BitPresTagBMP585/pcbway_production/2026-09-04-19-26-51/BitPresTagBMP585.kicad_pcb_bom.csv",
+"BoardDesigns/Tags/imutag-smps/pcbway_production/2026-09-03-07-51-02/imutag-smps.kicad_pcb_bom.csv",
+"BoardDesigns/Tags/imutag-smps/pcbway_production/2026-09-24-11-55-15/imutag-smps.kicad_pcb_bom.csv"
+]
+},
+{
+"repo": "taltechloc/hw-open-fluidic-flow-sensor",
+"commit": "d084af89c18d4558db75678843f1fa526a56580f",
+"licence": "GPL-3.0",
+"paths": [
+"Electronics/Sensor Driver PCB/BOM/SensordriverPCB_BOM.csv"
+]
+},
+{
+"repo": "tarinaroope/msx-pulse",
+"commit": "8a92311cfcf4c94ac3fe89b9de12e172e80aaf56",
+"licence": "MIT",
+"paths": [
+"docs/BOM.csv"
+]
+},
+{
+"repo": "teapotlaboratories/bwlr1e",
+"commit": "3ce0b8563bbacfd46ede4695ad795452677a3b29",
+"licence": "MIT",
+"paths": [
+"hardware/main/kicad/production/TeapotlabsBWLR1E_BOM.csv",
+"hardware/programmer/kicad/production/TeapotlabsBWLR1EProgrammer_BOM.csv"
+]
+},
+{
+"repo": "teapotlaboratories/feather-rak3172",
+"commit": "3d07959fe17d5e80ef144d2306df94c57608312a",
+"licence": "MIT",
+"paths": [
+"hardware/kicad/assembly/jlcpcb/TeapotFeatherRAK3172_BOM.csv",
+"hardware/kicad/assembly/pcbway/TeapotFeatherRAK3172_BOM.csv"
+]
+},
+{
+"repo": "teapotlaboratories/plantpal",
+"commit": "a7f4998017e32f90101546dcfe609b34802b0986",
+"licence": "MIT",
+"paths": [
+"hardware/kicad/production/TeapotlabsPlantpal_BOM.csv"
+]
+},
+{
+"repo": "tekk/omi-mirror",
+"commit": "31ae65875900a82e26d3189ee9e3c79dfbdb5d25",
+"licence": "MIT",
+"paths": [
+"omi/hardware/consumer/bom/omi-bom.csv"
+]
+},
+{
+"repo": "thagreatjoel/Lumino-Uno",
+"commit": "fadf0d52d130903521dd54175379bac0a3aec488",
+"licence": "MIT",
+"paths": [
+"Requirements/BOM.csv"
+]
+},
+{
+"repo": "thehackersloth/openhelm",
+"commit": "917d4cdbe51598abd26edf572961f644da105b90",
+"licence": "MIT",
+"paths": [
+"hardware/ais-transponder/bom/ais-transponder-bom.csv",
+"hardware/engine-monitor/bom/engine-monitor-bom.csv",
+"hardware/weather-receiver/bom/weather-receiver-bom.csv"
+]
+},
+{
+"repo": "themainframe/5g-m2-usb3-interface-pcb",
+"commit": "4bea91de9952e798039c11dd05297152a1531d69",
+"licence": "MIT",
+"paths": [
+"bom/usb3-ngff-carrier_bom_1.csv"
+]
+},
+{
+"repo": "thomasfredericks/EuroESP32",
+"commit": "426b42a83dcb0bf5915061967bc7e52717599eda",
+"licence": "MIT",
+"paths": [
+"EuroESP32-BOM-Digikey.csv"
+]
+},
+{
+"repo": "timex-sinclair-projects/tspico-hardware",
+"commit": "b3e92781c2f360c40fcb3d58e1ee76b77d365df5",
+"licence": "CERN-OHL-S-2.0",
+"paths": [
+"hardware-v2.6/bom/tspico-v2.6-bom-full.csv"
+]
+},
+{
+"repo": "timonsku/Damn-Linux-Tablet-PCB-Design-Files",
+"commit": "11566194092192198b369de68de5fa0d76b9a36c",
+"licence": "CC-BY-SA-4.0",
+"paths": [
+"PCB/Prototypes/Jetson Carrier rev2/DLT_Jetson_Nano_BOM.csv"
+]
+},
+{
+"repo": "tinue/Sharp-Data-Exchange-Hardware",
+"commit": "20acc5b4ea3b5064a58ca0e2a75c73c9258ac323",
+"licence": "GPL-3.0",
+"paths": [
+"hardware/pcb/fab/sharp-interface-bom.csv"
+]
+},
+{
+"repo": "tinyvision-ai-inc/pico-ice",
+"commit": "00e13360969d01fbb9663e4ea17f723c1a8e8400",
+"licence": "MIT",
+"paths": [
+"Board/Rev0/Output Files/Assembly/pico-ice_bom_0.3.csv"
+]
+},
+{
+"repo": "tirofina/bubble_lock",
+"commit": "522f72a76d938f0408782c72f433622ed824e0a9",
+"licence": "Apache-2.0",
+"paths": [
+"keyring/pcb/r26/assembly/BOM_JLCPCB.csv"
+]
+},
+{
+"repo": "tjko/fanpico",
+"commit": "a1e735690f03c2adc54664af2037a094a63683df",
+"licence": "GPL-3.0",
+"paths": [
+"boards/fanpico-0804D/bom.csv"
+]
+},
+{
+"repo": "todbot/picostepseq",
+"commit": "e0c6898ad5393ea4b13ec957936cf218ff36f0e7",
+"licence": "GPL-3.0",
+"paths": [
+"hardware/picostepseq_bom.csv"
+]
+},
+{
+"repo": "tofergregg/IBM-Wheelwriter-Hack",
+"commit": "04584c7f348c8331dafaf8f94d2656ac42dfc9a9",
+"licence": "MIT",
+"paths": [
+"ROM/lexmark/KiCad-Wheelwriter-Option-PCB/old/Wheelwriter-Interface/BOM.csv"
+]
+},
+{
+"repo": "tombueng/LuxDMX",
+"commit": "781117a8e470f31ac292a9e64fd0bc1122f14b4f",
+"licence": "Apache-2.0",
+"paths": [
+"hardware-carrier/production/BOM.csv",
+"hardware-carrier/production/luxdmx-carrier-bom.csv"
+]
+},
+{
+"repo": "tomrodinger/servomotor",
+"commit": "4cfb44921fcf4d45dd67ac64beaa1c80ebd714de",
+"licence": "MIT",
+"paths": [
+"PCB/Servomotor1/V27/BOM_servo_motor.csv",
+"PCB/Servomotor1/V27/Manufacturing files/BOM_servo_motor.csv"
+]
+},
+{
+"repo": "tonyp7/esp32-nixie-clock",
+"commit": "7e670292a4909e7651a57cdcddf3f031d3a4b3fa",
+"licence": "MIT",
+"paths": [
+"bom/clock-face/clock-face-bom.csv"
+]
+},
+{
+"repo": "toxicwind/paintball-field",
+"commit": "451ef453c302b9e0d48164107b46106bddaa529f",
+"licence": "MIT",
+"paths": [
+"hardware/ap_node/BOM.csv",
+"hardware/band_v1.0/BOM.csv"
+]
+},
+{
+"repo": "trope-oshw/anthracite",
+"commit": "31e06bbcf3eadfdf86916a535cdcf5c308600310",
+"licence": "CERN-OHL-S-2.0",
+"paths": [
+"docs/bom/bom-top.csv"
+]
+},
+{
+"repo": "tuskinnovationsglobal/DESK",
+"commit": "9e44e7ca7d64b4997b5cf1c8afcd7f355b34c79b",
+"licence": "MIT",
+"paths": [
+"projects/WATCH/bom.csv"
+]
+},
+{
+"repo": "tyrigi/ESP32-Keypad",
+"commit": "fd0bd0f1463c3199f3849444cb6ce19d1a7dde85",
+"licence": "GPL-3.0",
+"paths": [
+"KeypadBoard/Keypad_BOM.csv"
+]
+},
+{
+"repo": "udu3324/mpe32board-midi",
+"commit": "7a5e280c4a86e4fc87a1532b2d9daf0a18ca3792",
+"licence": "GPL-3.0",
+"paths": [
+"pcb/mpe32board/pcbway_production/2026-07-11-15-12-01/mpe32board.kicad_pcb_bom.csv"
+]
+},
+{
+"repo": "valenparamero-crypto/M.A.V.I",
+"commit": "5ed0f3ed05e584864e03ff35337ea5c7d6415104",
+"licence": "MIT",
+"paths": [
+"dise\u00f1o electr\u00f3nico/04_Fabricaci\u00f3n/MAVI_PCB_BOM.csv"
+]
+},
+{
+"repo": "vamshikrishnaramasamy/oso-keyboard",
+"commit": "4a720ac1f1a97fbdeb8e77728d355650dae807fc",
+"licence": "MIT",
+"paths": [
+"hardware/bom.csv"
+]
+},
+{
+"repo": "vayun-mathur/Modern-Apps",
+"commit": "23ee81d9a5b0747a1f970d444a460a7c98020539",
+"licence": "GPL-3.0",
+"paths": [
+"firmware/ma-scale/hardware/bom_pcbway.csv",
+"firmware/matter-hub/hardware/bom_jlcpcb.csv",
+"firmware/matter-hub/hardware/bom_pcbway.csv"
+]
+},
+{
+"repo": "w0rxbend/worxboard",
+"commit": "19c7030e8df3625960460345333847c6d192b380",
+"licence": "GPL-3.0",
+"paths": [
+"pcb/production/left/pcbway/bom.csv"
+]
+},
+{
+"repo": "w0rxbend/worxboard-ergo",
+"commit": "f080bac185b65768ca0963799bd29c36c0053973",
+"licence": "GPL-3.0",
+"paths": [
+"docs/bom.csv"
+]
+},
+{
+"repo": "wasyl07/skylark",
+"commit": "fe558071f0e680962bb563be5aedc51c08540a79",
+"licence": "GPL-3.0",
+"paths": [
+"BeagleBone-cape/production/bom2.csv"
+]
+},
+{
+"repo": "westerberg-lab-be/wl-xtilt",
+"commit": "3c9b70b6b4bd58ad260f316ef75050ad0e042e2b",
+"licence": "Apache-2.0",
+"paths": [
+"hardware/tilt/fab/tilt-bom-pcbway.csv"
+]
+},
+{
+"repo": "whitfijs-jw/Volvo240-DigitalDash",
+"commit": "793452919127065536bcb7a08f98838fa963d75e",
+"licence": "MIT",
+"paths": [
+"QtDash/Hardware/DashHat/Board Revisions/Rev A/dash-hat-parts.csv",
+"QtDash/Hardware/DashHat/dash-hat-BOM.csv",
+"QtDash/Hardware/DashHat/dash-hat-parts.csv"
+]
+},
+{
+"repo": "wilsondr9999/1024-Capacitor-Discharger",
+"commit": "829f63cf6b48f2cdf5fb1b910a4bd7235189d800",
+"licence": "CC-BY-SA-4.0",
+"paths": [
+"KiCAD Project - Discharger/BOM/BOM 1024 Capacitor Discharger.csv"
+]
+},
+{
+"repo": "worxbend/worxpad",
+"commit": "8f57fb89af2e1b679f0dd6036557764a77684587",
+"licence": "GPL-3.0",
+"paths": [
+"pcb/production/pcbway/bom-mpn.csv"
+]
+},
+{
+"repo": "xlazam01/RPi-AllSkyBoard",
+"commit": "31ab93264693ada9eb23f032c070ac88f1b3a7e5",
+"licence": "GPL-3.0",
+"paths": [
+"hw/bom.csv"
+]
+},
+{
+"repo": "xqe2011/saihub",
+"commit": "aa58f4c67eb523080de258470b59112683b718f5",
+"licence": "MIT",
+"paths": [
+"hardware/docs/bom.csv"
+]
+},
+{
+"repo": "y-suyama/FlexLogicMini_EVB",
+"commit": "d6afdf82dcc060fa8e1320bdaa71b6a81cec52be",
+"licence": "BSD-3-Clause",
+"paths": [
+"FlexLogicMini_EVB_BOM.csv"
+]
+},
+{
+"repo": "y-suyama/FlexLogic_EVB",
+"commit": "e581260b8aab08732a7cf1b57fd05ca63473343f",
+"licence": "Apache-2.0",
+"paths": [
+"FlexLogic_EVB_BOM.csv"
+]
+},
+{
+"repo": "yann-ygn/horizon-projects",
+"commit": "ef0c9b0c632dea498d13e184fdc5b54032e0fafd",
+"licence": "MIT",
+"paths": [
+"bass-compressor-2/BOM.csv",
+"compressor/BOM.csv",
+"the-tone-cushion/_output/BOM.csv"
+]
+},
+{
+"repo": "yann-ygn/vscode-spinasm",
+"commit": "9f940305361f41e11289f6cefe06d9f764db4a5a",
+"licence": "MIT",
+"paths": [
+"assembly/BOM/BOM.csv"
+]
+},
+{
+"repo": "yasuhide0802/Swarm-Body",
+"commit": "d6e99b375a34ac9918ad79f6bf22e74658be7508",
+"licence": "MIT",
+"paths": [
+"hardware/circuit/BOM-001L.csv"
+]
+},
+{
+"repo": "yegors/true-horizon",
+"commit": "c05705e7812374ef033936d2d0329f3da4ddb393",
+"licence": "GPL-3.0",
+"paths": [
+"hardware/pod-board/bom.csv"
+]
+},
+{
+"repo": "yinsanbian/supercap-backup-12v",
+"commit": "e6fa823b13bf011c234d083df217a258164b72b9",
+"licence": "MIT",
+"paths": [
+"manufacturing/bom/BOM-supercap-backup-JLCPCB_SMD_ONLY.csv",
+"manufacturing/bom/BOM-supercap-backup.csv"
+]
+},
+{
+"repo": "ysoyjcgoxohxoh/Bird3",
+"commit": "4517570fa00aee2574b3fd431d3978af53dccac3",
+"licence": "MIT",
+"paths": [
+"PCB/Bird3Controller_Rev2/BOM.csv",
+"PCB/Bird3Controller_Rev3/BOM.csv"
+]
+},
+{
+"repo": "yukihamada/koe-device",
+"commit": "a9871db66fd7337b4011b6b5eed3b9dbbebf570d",
+"licence": "MIT",
+"paths": [
+"manufacturing/turnkey/coin-lite/BOM-FULL.csv"
+]
+},
+{
+"repo": "yuschenko-mehan/robotized-gearbox-controller-for-STM32",
+"commit": "9e520aed92b30124d5a89057cecffcf2f5f03c78",
+"licence": "AGPL-3.0",
+"paths": [
+"Docs/BOM_gearbox.csv"
+]
+},
+{
+"repo": "zcohen-nerd/SPARK",
+"commit": "e474e72ee9f1e0954f0d19dfd89c862ae15bf1d3",
+"licence": "CERN-OHL-S-2.0",
+"paths": [
+"bom/bom_master.csv"
+]
+},
+{
+"repo": "zephris/project_A",
+"commit": "73ca72e214686d2475e38a296d01f31b4b031bb9",
+"licence": "GPL-2.0",
+"paths": [
+"manufacturing/PHBox_2026-10-06_DFM_resolved/assembly/BOM-JLCPCB.csv"
+]
+},
+{
+"repo": "zeugmaster/nucula-board",
+"commit": "78e5891bb76745feffe0c2ac38e27e92bc887c31",
+"licence": "CERN-OHL-S-2.0",
+"paths": [
+"docs/bom.csv"
+]
+},
+{
+"repo": "zongr-ce/8_bit_CPU_FPGA",
+"commit": "54c15c9abaa7980f423a06b0b3d9d54f51de4e25",
+"licence": "CC0-1.0",
+"paths": [
+"PCB_KiCad/BOM.csv",
+"PCB_KiCad/BOM_digikey.csv",
+"PCB_KiCad/single_board/BOM.csv"
+]
+}
+]

@@ -1,0 +1,90 @@
+{
+ "project": "EwoudVV/ducktop2",
+ "licence": "MIT",
+ "lines": [
+  {
+   "value": "",
+   "description": "BAT54WS BAT supply reverse block",
+   "footprint": "Diode_SMD:D_SOD-323",
+   "mpn": "BAT54WS-7-F"
+  },
+  {
+   "value": "",
+   "description": "CSD18540Q5B high-side charge",
+   "footprint": "ducktop2:CSD18540Q5B_DNK",
+   "mpn": "CSD18540Q5B"
+  },
+  {
+   "value": "",
+   "description": "SN74LVC1G08DBVR temperature/current readiness",
+   "footprint": "Package_TO_SOT_SMD:SOT-23-5",
+   "mpn": "SN74LVC1G08DBVR"
+  },
+  {
+   "value": "",
+   "description": "SN74LVC1G17DBVR raw readiness buffer",
+   "footprint": "Package_TO_SOT_SMD:SOT-23-5",
+   "mpn": "SN74LVC1G17DBVR"
+  },
+  {
+   "value": "",
+   "description": "TPS22810DBVR thermal supply shutdown",
+   "footprint": "Package_TO_SOT_SMD:SOT-23-6",
+   "mpn": "TPS22810DBVR"
+  },
+  {
+   "value": "",
+   "description": "TPS26600PWPR latched startup current limit",
+   "footprint": "ducktop2:HTSSOP16_EP_ThermalVias",
+   "mpn": "TPS26600PWPR"
+  },
+  {
+   "value": "",
+   "description": "BSS138 CHG thermal CTR pull-down",
+   "footprint": "Package_TO_SOT_SMD:SOT-23",
+   "mpn": "BSS138LT1G"
+  },
+  {
+   "value": "1N5819HW RTC_BAT diode-OR from MCU_3V3",
+   "description": "",
+   "footprint": "Diode_SMD:Nexperia_CFP3_SOD-123W",
+   "mpn": "1N5819HW"
+  },
+  {
+   "value": "2N7002 DFU-mode USB mux force-enable",
+   "description": "",
+   "footprint": "Package_TO_SOT_SMD:SOT-23",
+   "mpn": "2N7002KT1G"
+  },
+  {
+   "value": "2N7002 maker header isolation enable gate",
+   "description": "",
+   "footprint": "Package_TO_SOT_SMD:SOT-23",
+   "mpn": "2N7002KT1G"
+  },
+  {
+   "value": "2N7002 physical host-VBUS USB connect gate",
+   "description": "",
+   "footprint": "Package_TO_SOT_SMD:SOT-23",
+   "mpn": "2N7002KT1G"
+  },
+  {
+   "value": "2N7002K DFP USB2 enable inverter",
+   "description": "",
+   "footprint": "Package_TO_SOT_SMD:SOT-23",
+   "mpn": "2N7002KT1G"
+  },
+  {
+   "value": "2N7002K radio-PG USB enable",
+   "description": "",
+   "footprint": "Package_TO_SOT_SMD:SOT-23",
+   "mpn": "2N7002KT1G"
+  },
+  {
+   "value": "2N7002KT1G fan PWM open-drain sink",
+   "description": "",
+   "footprint": "Package_TO_SOT_SMD:SOT-23",
+   "mpn": "2N7002KT1G"
+  }
+ ]
+}

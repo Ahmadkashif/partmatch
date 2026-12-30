@@ -1,0 +1,228 @@
+{
+ "projects": {
+  "fit": 214,
+  "test": 219
+ },
+ "lines": {
+  "fit": 6496,
+  "test": 6622,
+  "test_in_catalogue": 966
+ },
+ "methods": {
+  "partmatch": {
+   "accepted": 252,
+   "accepted_right": 240,
+   "precision": 0.9524,
+   "no_touch": 0.2484,
+   "cut_off": 0.9875,
+   "first_right": 0.734,
+   "in_top_5": 0.7961
+  },
+  "exact lookup": {
+   "accepted": 244,
+   "accepted_right": 220,
+   "precision": 0.9016,
+   "no_touch": 0.2277,
+   "cut_off": 1.0,
+   "first_right": 0.2277
+  },
+  "nearest spelling": {
+   "accepted": 0,
+   "accepted_right": 0,
+   "precision": null,
+   "no_touch": 0.0,
+   "cut_off": 1.01,
+   "first_right": 0.619
+  }
+ },
+ "aims": [
+  {
+   "aim": 0.99,
+   "accepted": 3,
+   "accepted_right": 3,
+   "precision": 1.0,
+   "no_touch": 0.0031,
+   "cut_off": 0.9996
+  },
+  {
+   "aim": 0.98,
+   "accepted": 252,
+   "accepted_right": 240,
+   "precision": 0.9524,
+   "no_touch": 0.2484,
+   "cut_off": 0.9875
+  },
+  {
+   "aim": 0.97,
+   "accepted": 427,
+   "accepted_right": 401,
+   "precision": 0.9391,
+   "no_touch": 0.4151,
+   "cut_off": 0.9315
+  },
+  {
+   "aim": 0.95,
+   "accepted": 626,
+   "accepted_right": 582,
+   "precision": 0.9297,
+   "no_touch": 0.6025,
+   "cut_off": 0.7416
+  }
+ ],
+ "by_text": {
+  "full number in the text": {
+   "accepted": 174,
+   "accepted_right": 173,
+   "precision": 0.9943,
+   "no_touch": 0.4601,
+   "cut_off": 0.9875,
+   "known": 376,
+   "first_right": 0.9894
+  },
+  "full number missing": {
+   "accepted": 78,
+   "accepted_right": 67,
+   "precision": 0.859,
+   "no_touch": 0.1136,
+   "cut_off": 0.9875,
+   "known": 590,
+   "first_right": 0.5712
+  }
+ },
+ "curve": [
+  {
+   "cut_off": 0.3,
+   "accepted": 714,
+   "right": 643
+  },
+  {
+   "cut_off": 0.4,
+   "accepted": 702,
+   "right": 638
+  },
+  {
+   "cut_off": 0.5,
+   "accepted": 686,
+   "right": 628
+  },
+  {
+   "cut_off": 0.6,
+   "accepted": 662,
+   "right": 610
+  },
+  {
+   "cut_off": 0.7,
+   "accepted": 639,
+   "right": 592
+  },
+  {
+   "cut_off": 0.8,
+   "accepted": 594,
+   "right": 551
+  },
+  {
+   "cut_off": 0.85,
+   "accepted": 543,
+   "right": 506
+  },
+  {
+   "cut_off": 0.9,
+   "accepted": 476,
+   "right": 446
+  },
+  {
+   "cut_off": 0.93,
+   "accepted": 428,
+   "right": 402
+  },
+  {
+   "cut_off": 0.95,
+   "accepted": 399,
+   "right": 379
+  },
+  {
+   "cut_off": 0.96,
+   "accepted": 375,
+   "right": 357
+  },
+  {
+   "cut_off": 0.97,
+   "accepted": 339,
+   "right": 323
+  },
+  {
+   "cut_off": 0.975,
+   "accepted": 319,
+   "right": 303
+  },
+  {
+   "cut_off": 0.98,
+   "accepted": 294,
+   "right": 280
+  },
+  {
+   "cut_off": 0.985,
+   "accepted": 268,
+   "right": 255
+  },
+  {
+   "cut_off": 0.9875,
+   "accepted": 252,
+   "right": 240
+  },
+  {
+   "cut_off": 0.99,
+   "accepted": 230,
+   "right": 218
+  },
+  {
+   "cut_off": 0.995,
+   "accepted": 164,
+   "right": 160
+  }
+ ],
+ "calibration": [
+  {
+   "from": 0,
+   "lines": 5895,
+   "said": 0.006,
+   "right": 0.011
+  },
+  {
+   "from": 0.2,
+   "lines": 25,
+   "said": 0.301,
+   "right": 0.36
+  },
+  {
+   "from": 0.4,
+   "lines": 40,
+   "said": 0.511,
+   "right": 0.7
+  },
+  {
+   "from": 0.6,
+   "lines": 68,
+   "said": 0.723,
+   "right": 0.868
+  },
+  {
+   "from": 0.8,
+   "lines": 118,
+   "said": 0.855,
+   "right": 0.89
+  },
+  {
+   "from": 0.9,
+   "lines": 137,
+   "said": 0.941,
+   "right": 0.898
+  },
+  {
+   "from": 0.97,
+   "lines": 339,
+   "said": 0.991,
+   "right": 0.953
+  }
+ ]
+}
